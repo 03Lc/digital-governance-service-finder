@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.7.0] - 2026-12-19
+### Added
+- Direct links to verified task-specific government portals for passport pre-enrolment, NID status, PAN registration, driving licence portal selection and company e-service registration.
+- Province and district selector for finding relevant district administration and transport offices.
+- Direct Kaski DAO service information and published branch contact numbers; other district DAO results route to the official Ministry of Home Affairs office directory and map search.
+### Changed
+- Service detail primary actions now open task-specific portals rather than ministry homepages wherever a verified direct destination is available.
+- Clearly labels office directory and map links as office discovery, not online application.
+
+
 All notable project changes are documented here. GovFind Nepal follows Semantic Versioning.
 
 ## [1.6.0] - 2026-12-19
