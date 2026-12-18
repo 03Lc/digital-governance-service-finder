@@ -1,6 +1,16 @@
 # Changelog
 
-All notable project changes are documented here. This project follows Semantic Versioning (SemVer).
+All notable project changes are documented here. GovFind Nepal follows Semantic Versioning.
+
+## [1.6.0] - 2026-12-19
+### Changed
+- Consolidated service discovery and the government/ministry directory into one responsive page.
+- Removed the separate ministry-page navigation and radial diagram.
+- Reorganized the home page around citizen tasks and common service journeys.
+- Added quick task shortcuts for passport, National ID, driving licence, PAN/tax, citizenship information and local services.
+- Added an in-page searchable directory of federal institutions.
+- Improved mobile layout and kept service detail guidance in an accessible dialog.
+- Added a research note distinguishing common tasks from a live popularity ranking.
 
 ## [1.5.0] - 2026-12-19
 ### Changed
@@ -9,11 +19,4 @@ All notable project changes are documented here. This project follows Semantic V
 
 ## [1.4.0] - 2026-12-19
 ### Added
-- Interactive Government of Nepal ministry directory with a radial map and mobile list.
-- English and Nepali ministry names and responsibility summaries.
-- Searchable ministry cards and official/legal reference links.
-
-### Changed
-- Updated the directory to the 18 federal institutions listed under the 2083 Work Division Rules.
-- Separated ministry structure from ministerial appointments and shared portfolios.
-
+- Government of Nepal ministry directory and bilingual institution information.
