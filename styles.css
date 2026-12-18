@@ -8,3 +8,15 @@ main{max-width:1100px;margin:auto;padding:0 26px}.hero{padding:100px 0 76px;text
 @media(max-width:760px){.topbar{height:66px;padding:0 18px}.topbar nav{display:none}main{padding:0 18px}.hero{padding:75px 0 60px}.hero h1{letter-spacing:-2px}.hero-copy{font-size:14px}.hero-foot{gap:9px;flex-wrap:wrap}.section-heading{display:block}.results-label{margin-top:12px}.service-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.how-section{padding:55px 0}.notice{margin-bottom:48px}footer{padding:22px 18px;gap:12px;flex-wrap:wrap}footer>span{order:3;width:100%}}
 @media(max-width:480px){.service-grid{grid-template-columns:1fr}.service-card{min-height:285px}.card-image{height:150px}.hero h1{font-size:43px}.search-wrap{height:55px;padding:0 12px}.search-wrap kbd{display:none}.quick-search{flex-wrap:wrap}.section-heading h2,.how-section h2{font-size:25px}.category-btn{padding:8px 11px}}
 .reference-strip{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 20px;margin:0 0 24px;border:1px solid var(--line);border-radius:12px;background:#111e30}.reference-strip>span{font-size:9px;letter-spacing:1.5px;color:#7e9dc6;font-weight:700}.reference-strip a{font-size:12px;color:#b9d3f7;text-decoration:underline;text-underline-offset:3px}.reference-strip small{font-size:10px;color:#7f91a9;margin-left:auto}.service-dialog[open]{max-height:88vh;overflow:auto}
+
+/* Accessibility and final polish */
+.skip-link{position:fixed;z-index:1000;top:10px;left:10px;transform:translateY(-160%);padding:10px 14px;border-radius:8px;background:#e4efff;color:#102039;font-weight:700}
+.skip-link:focus{transform:translateY(0)}
+:focus-visible{outline:2px solid #8db9ff;outline-offset:3px}
+button,a,input{font:inherit}
+button{ -webkit-tap-highlight-color:transparent}
+.service-card:focus-visible,.category-btn:focus-visible,.language:focus-visible,.quick-search button:focus-visible{outline:2px solid #8db9ff;outline-offset:3px}
+.card-image img{background:#1b2b41}
+.footer-meta{color:#8294ab}.footer-meta a{color:#b9d3f7;text-decoration:underline;text-underline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media(max-width:760px){.reference-strip small{margin-left:0;width:100%}.footer-meta{width:100%}}
