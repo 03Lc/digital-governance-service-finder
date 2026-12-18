@@ -137,3 +137,17 @@ button{ -webkit-tap-highlight-color:transparent}
 @keyframes heroFlag{0%,100%{transform:rotate(-2deg) skewY(-2deg)}50%{transform:rotate(3deg) skewY(2deg)}}
 @media(max-width:760px){.hero{margin:0 -16px;padding:76px 16px 58px;border-radius:0 0 20px 20px}.hero-flag{right:7%;top:12%;transform:scale(.8)}}
 @media(prefers-reduced-motion:reduce){.hero-scenery:before,.hero-sun,.hero-cloud,.hero-mountains,.hero-flag{animation:none!important}.hero-mountains{transform:none}}
+
+
+/* v1.9.5 — improve foreground contrast over the animated scenery */
+.hero-scenery:after{background:linear-gradient(180deg,rgba(4,11,22,.52) 0%,rgba(4,11,22,.48) 46%,rgba(4,11,22,.94) 100%)}
+.hero .eyebrow{color:#f0f6ff;text-shadow:0 2px 8px rgba(0,0,0,.55)}
+.hero h1{color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.72)}
+.hero h1 span{background:linear-gradient(90deg,#c5dcff,#a8f0df);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 8px rgba(0,0,0,.38))}
+.hero-copy{color:#f0f5fb;text-shadow:0 2px 8px rgba(0,0,0,.72);font-weight:500}
+.hero .hero-foot,.hero .quick-search{color:#edf4fc;text-shadow:0 1px 5px rgba(0,0,0,.6)}
+.hero .quick-search button{background:rgba(5,14,27,.82);border-color:rgba(225,238,255,.38);color:#f4f8ff}
+.hero .search-wrap{background:rgba(4,13,26,.92);border:1px solid rgba(224,238,255,.62);box-shadow:0 12px 38px rgba(0,0,0,.34)}
+.hero .search-wrap input{color:#fff}
+.hero .search-wrap input::placeholder{color:#b9c8da}
+.hero .search-wrap kbd{color:#d8e4f3;border-color:#60758e}
