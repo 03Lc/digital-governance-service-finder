@@ -63,3 +63,26 @@ button{ -webkit-tap-highlight-color:transparent}
 .government-hub{background:radial-gradient(circle at 35% 25%,#315b83,#183653 68%,#101d30);border-color:rgba(129,194,242,.65)}
 .hub-emblem{font-size:28px}
 @media(max-width:760px){.ministry-node{min-height:76px}.node-name{font-size:11px}}
+
+
+/* v1.9.0 — compact emoji service cards and national-emblem ministry links */
+.service-card{min-height:0;padding:0}
+.service-card .card-body{padding:18px 18px 16px}
+.service-card .card-top{justify-content:flex-start;gap:10px;margin-bottom:15px}
+.service-card .service-icon{width:44px;height:44px;border-radius:13px;font-size:23px;background:linear-gradient(145deg,#29496d,#1b304a);border:1px solid rgba(137,180,239,.22)}
+.service-card .tag{margin-left:auto}
+.service-card .arrow{font-size:17px}
+.service-kicker{display:block;color:#82a9d9;font-size:9px;font-weight:800;letter-spacing:1.5px;margin-bottom:5px}
+.service-card h3{font-size:16px;line-height:1.35;margin-bottom:7px}
+.service-hook{color:#dceaff!important;font-size:13px!important;font-weight:700;line-height:1.45!important;margin-bottom:5px!important}
+.service-summary{font-size:11px!important;line-height:1.55!important;min-height:34px}
+.service-card .card-meta{padding-top:11px;margin-top:11px;border-top:1px solid var(--line);color:#9bbce9;font-weight:700}
+.dialog-service-icon{width:62px;height:62px;display:grid;place-items:center;border-radius:17px;background:linear-gradient(145deg,#29496d,#1b304a);font-size:32px;margin:12px 0 17px;border:1px solid rgba(137,180,239,.22)}
+.ministry-node{display:grid;text-decoration:none;grid-template-columns:35px 1fr;grid-template-rows:1fr auto}
+.ministry-node:focus-visible{outline:2px solid #a8caff;outline-offset:4px}
+.node-icon img{display:block;width:27px;height:27px;object-fit:contain}
+.government-hub{gap:5px}
+.hub-emblem{display:grid;place-items:center;width:48px;height:48px;margin-bottom:2px}
+.hub-emblem img{width:46px;height:46px;object-fit:contain;filter:drop-shadow(0 2px 5px rgba(0,0,0,.25))}
+@media(max-width:760px){.service-card{min-height:0}.service-card .card-body{padding:16px}.service-summary{min-height:0}}
+@media(max-width:480px){.service-card .card-body{padding:16px}.service-card h3{font-size:15px}}
