@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Find digital government services in Nepal. Explore service guides, requirements and official portals.">
+  <title>GovFind Nepal — Digital Government Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">G</span><span>GovFind<span class="brand-light"> Nepal</span></span></a>
+    <nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#about">About</a></nav>
+    <button class="language" id="languageButton" type="button" title="Language support coming soon">EN <span>⌄</span></button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> YOUR GUIDE TO DIGITAL PUBLIC SERVICES</div>
+      <h1>Government services,<br><span>easier to find.</span></h1>
+      <p class="hero-copy">Find the right online government service in Nepal. Understand what you need, where to apply, and how to get started.</p>
+      <div class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Search passport, PAN, national ID..." autocomplete="off"><kbd>⌘ K</kbd></div>
+      <div class="quick-search"><span>Popular:</span><button data-search="passport">Passport</button><button data-search="national id">National ID</button><button data-search="pan">PAN</button></div>
+      <div class="hero-foot"><span><b id="serviceCount">0</b> service guides</span><i></i><span>One place to get started</span><i></i><span>Official links</span></div>
+    </section>
+    <section class="service-section" id="services">
+      <div class="section-heading"><div><div class="eyebrow muted">EXPLORE THE DIRECTORY</div><h2>What do you need help with?</h2><p>Browse by category or search for a specific service.</p></div><div class="results-label" id="resultsLabel">Showing all services</div></div>
+      <div class="category-row" id="categoryFilters" aria-label="Filter by category"></div><div class="service-grid" id="serviceGrid"></div>
+      <div class="empty-state" id="emptyState" hidden><div class="empty-icon">⌕</div><h3>No services found</h3><p>Try another keyword or choose a different category.</p><button class="outline-btn" id="clearFilters">Clear filters</button></div>
+    </section>
+    <section class="how-section" id="how"><div class="eyebrow muted">SIMPLE BY DESIGN</div><h2>From question to official portal.</h2><div class="steps">
+      <article><span>01</span><div class="step-icon">⌕</div><h3>Find a service</h3><p>Search or browse categories to find the government service you need.</p></article>
+      <article><span>02</span><div class="step-icon">▤</div><h3>Check the details</h3><p>Review the overview, requirements and useful preparation notes.</p></article>
+      <article><span>03</span><div class="step-icon">↗</div><h3>Continue officially</h3><p>Use the official government link to confirm details and proceed.</p></article>
+    </div></section>
+    <section class="notice" id="about"><div class="notice-icon">ⓘ</div><div><h3>Independent student project</h3><p>GovFind Nepal is an informational directory and is not a government website. Requirements, fees and procedures can change. Always confirm current information on the linked official government portal before applying. This project does not collect application documents or government identity numbers.</p></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">G</span><span>GovFind<span class="brand-light"> Nepal</span></span></a><span>Built as an educational e-governance project.</span><a href="#services">Back to services ↑</a></footer>
+  <dialog id="serviceDialog" class="service-dialog"><button class="dialog-close" id="dialogClose" aria-label="Close">×</button><div id="dialogContent"></div></dialog>
+  <script src="services.js"></script><script src="app.js"></script>
+</body>
+</html>
