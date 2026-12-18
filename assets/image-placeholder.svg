@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-label="GovFind Nepal service image placeholder">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d3554"/><stop offset="1" stop-color="#102b37"/></linearGradient></defs>
+<rect width="900" height="420" fill="url(#bg)"/>
+<circle cx="450" cy="175" r="74" fill="#7ca9e9" opacity=".16"/>
+<path d="M450 112 510 146v68l-60 34-60-34v-68z" fill="#8db9ef" opacity=".82"/>
+<path d="M450 135v90m-30-62h60m-60 31h60" stroke="#102039" stroke-width="9" stroke-linecap="round"/>
+<text x="450" y="320" fill="#dceaff" font-family="Arial,sans-serif" font-size="25" text-anchor="middle" letter-spacing="4">GOVFIND NEPAL</text>
+</svg>
