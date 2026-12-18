@@ -37,7 +37,3 @@ All notable project changes are documented here. This project follows Semantic V
 - Search, category filters and service detail dialogs.
 - Starter links to Nepal government service portals.
 
-[1.3.0]: https://github.com/03Lc/digital-governance-service-finder/releases/tag/v1.3.0
-[1.2.0]: https://github.com/03Lc/digital-governance-service-finder/releases/tag/v1.2.0
-[1.1.0]: https://github.com/03Lc/digital-governance-service-finder/releases/tag/v1.1.0
-[1.0.0]: https://github.com/03Lc/digital-governance-service-finder/releases/tag/v1.0.0
