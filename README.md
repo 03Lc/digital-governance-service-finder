@@ -1,74 +1,40 @@
 # GovFind Nepal — Digital Governance Service Finder
 
-A responsive student-built directory that helps people discover digital and public services in Nepal, understand where to start, and navigate to official government websites.
+A bilingual (English / नेपाली) student-built service directory inspired by the clear public-service navigation patterns of [India.gov.in](https://www.india.gov.in/) and the public-information approach of [America.gov](https://america.gov/). This is an independent educational project and is not affiliated with either website or any government.
 
 ## Features
-- Search service names, categories and descriptions
-- Filter by service category
-- Service detail dialogs with preparation notes and suggested steps
-- Links to relevant government websites
+- English and Nepali interface and service information
+- Service cards with illustrative photographs
+- Search and category filters
+- Detail views with preparation notes and suggested steps
+- Links to relevant official Nepal government portals
 - Responsive desktop and mobile layout
-- Service data separated from the interface in `services.js`
-- No login, tracking, or collection of identity documents
+- Static HTML, CSS and JavaScript; no backend required
 
 ## Run locally
-This is a static HTML/CSS/JavaScript project. No build tools or package installation are required.
-
-1. Clone or download this repository.
-2. Open `index.html` in a browser, or run a local server:
-
-```bash
-python3 -m http.server 8000
-```
-
-3. Visit http://localhost:8000.
+Open `index.html` in a browser, or run `python3 -m http.server 8000` and visit http://localhost:8000.
 
 ## Deploy with GitHub Pages
-1. Open **Settings → Pages** in this repository.
-2. Select **Deploy from a branch**.
-3. Choose `main` and `/ (root)`, then save.
-4. Wait for GitHub Pages to publish the site.
+In repository **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
 
 ## Project structure
 - `index.html` — page structure
-- `styles.css` — responsive visual design
-- `services.js` — starter service directory
-- `app.js` — search, filters and detail dialogs
-- `LICENSE` — MIT License
+- `styles.css` — responsive design
+- `services.js` — bilingual service data and image references
+- `app.js` — language switch, search, filters and detail dialogs
 
-## Add or edit a service
-Add an object to the `SERVICES` array in `services.js`:
-
-```js
-{
-  id: "example-service",
-  name: "Example service",
-  category: "Other services",
-  icon: "▤",
-  summary: "A short description.",
-  description: "More information about the service.",
-  requirements: ["Requirement to verify with the authority."],
-  steps: ["Step to verify with the authority."],
-  url: "https://example.gov.np/",
-  urlLabel: "Relevant government office"
-}
-```
-
-Use official government sources only. Verify links, fees, requirements and procedures before publishing changes.
+## Images and sources
+The current illustrative card images are served from Unsplash Source URLs. For a formal public release, confirm image licensing and consider downloading approved images into a local `assets/images` folder. Government service information links directly to the relevant official Nepal government websites. Confirm requirements, fees, and procedures with the authority; they can change.
 
 ## Important limitations
-- GovFind Nepal is an independent educational project, not a government website.
-- It does not submit applications, issue documents, accept payments, or verify identity.
-- Service requirements and fees may change. Users must confirm details with the relevant government authority.
-- The starter directory is informational. Review each entry and link before public deployment.
+- GovFind Nepal is not a government website.
+- It does not submit applications, issue documents, accept payments or verify identity.
+- Never enter sensitive identity information into this demo.
+- Service guidance is introductory; the linked authority is the source of current instructions.
 
-## Future improvements
-- Nepali / English language toggle
-- Municipality-level service directory
-- Admin dashboard and database
-- User-submitted corrections with moderation
-- Last-verified dates and source references for every service
-- Accessibility improvements and automated link checks
+## References
+- India National Portal: https://www.india.gov.in/
+- America.gov: https://america.gov/
 
 ## License
 MIT — see [LICENSE](LICENSE).
