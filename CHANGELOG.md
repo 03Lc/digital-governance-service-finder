@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.6
+- Introduced the GovFind Nepal brand mark: a magnifying glass framing Himalayan peaks, Nepal's flag and a public-service building.
+- Replaced the placeholder letter mark in the header and footer with the new logo.
+- Updated the site favicon and versioned branding assets; kept the independent-project identity clear.
+
+
 ## 1.9.5
 - Increased dark overlay and foreground text contrast over the animated Himalayan hero background.
 - Improved search field, quick-search chips and metadata readability.
