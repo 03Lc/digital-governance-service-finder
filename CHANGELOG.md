@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.3
+- Replaced the outdated federal directory with Nepal's current 18 ministries/institutions, counting the Office of the Prime Minister and Council of Ministers within the 18.
+- Removed obsolete and duplicate standalone ministry entries and corrected merged ministry names and responsibilities.
+- Updated official destination domains for the restructured ministries, including Science, Technology and Innovation; Information and Communication; Land Management; Agriculture, Forests and Environment; and Women, Children, Gender and Sexual Minorities, and Social Security.
+- Updated the Government directory introduction, README and asset cache versions.
+
 ## 1.9.2
 - Added a prominent website-identity banner inspired by public-sector transparency notices.
 - Clearly states GovFind Nepal is an independent student project, not a Government of Nepal website or an endorsed service.
