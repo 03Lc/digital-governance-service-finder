@@ -1,7 +1,7 @@
 # GovFind Nepal
 
 [![GitHub Pages](https://github.com/03Lc/digital-governance-service-finder/actions/workflows/pages.yml/badge.svg)](https://github.com/03Lc/digital-governance-service-finder/actions/workflows/pages.yml)
-[![Version](https://img.shields.io/badge/version-1.3.0-6c9df5)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.4.0-6c9df5)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-75cdb3.svg)](LICENSE)
 
 **A bilingual directory that helps people discover public and digital government services in Nepal.**
@@ -23,7 +23,7 @@ Finding the right government website or understanding where to begin can be conf
 - Links to relevant official Nepal government portals.
 - Responsive layout for desktop, tablet and mobile.
 - Static architecture: no account, database or personal-data collection.
-- GitHub Pages deployment workflow.
+- Interactive bilingual government ministry directory (18 federal institutions).\n- GitHub Pages deployment workflow.
 
 ### Screens and interface
 
@@ -78,7 +78,7 @@ To enable it:
 │   └── workflows/
 ├── assets/
 │   └── favicon.svg
-├── index.html
+├── ministries.html\n├── ministries.css\n├── ministries.js\n├── index.html
 ├── styles.css
 ├── services.js
 ├── app.js
@@ -122,7 +122,7 @@ The current cards use remote illustrative images hosted by Unsplash. They are vi
 - [x] Bilingual English/Nepali interface
 - [x] Service detail views and official portal links
 - [x] Responsive static website
-- [x] Project documentation and contribution templates
+- [x] Project documentation and contribution templates\n- [x] Interactive ministry directory based on the 2083 Work Division Rules
 - [ ] Verify and expand the service catalogue with source dates
 - [ ] Add municipality-specific service discovery
 - [ ] Add an accessible language and text-size preference
@@ -132,7 +132,7 @@ The current cards use remote illustrative images hosted by Unsplash. They are vi
 
 ## Project status
 
-**Version:** 1.3.0  
+**Version:** 1.4.0  
 **Status:** Educational MVP / active development  
 **Maintainer:** [03Lc](https://github.com/03Lc)
 
