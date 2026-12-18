@@ -151,3 +151,7 @@ button{ -webkit-tap-highlight-color:transparent}
 .hero .search-wrap input{color:#fff}
 .hero .search-wrap input::placeholder{color:#b9c8da}
 .hero .search-wrap kbd{color:#d8e4f3;border-color:#60758e}
+
+
+/* v1.9.6 — GovFind Nepal identity */
+.brand-mark{width:40px;height:40px;display:grid;place-items:center;overflow:hidden;border-radius:12px;background:linear-gradient(145deg,#173d6d,#10213a);border:1px solid rgba(151,192,247,.42);box-shadow:0 5px 18px rgba(36,103,180,.2);flex:0 0 auto}.brand-mark img{display:block;width:100%;height:100%;object-fit:contain;padding:1px}.footer-brand .brand-mark{width:34px;height:34px;border-radius:10px}
