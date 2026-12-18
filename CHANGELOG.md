@@ -6,7 +6,6 @@
 - Added responsive styling and reduced-motion support; animation uses lightweight CSS rather than a large autoplay video.
 - Versioned static assets and synchronized footer/version file.
 
-# Changelog
 
 ## 1.9.3
 - Replaced the outdated federal directory with Nepal's current 18 ministries/institutions, counting the Office of the Prime Minister and Council of Ministers within the 18.
