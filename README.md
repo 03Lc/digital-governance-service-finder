@@ -1,54 +1,50 @@
-# GovFind Nepal
+# 🇳🇵 GovFind Nepal
 
 ![GovFind Nepal logo](assets/govfind-logo.svg)
 
-
 [![GitHub Pages](https://github.com/03Lc/digital-governance-service-finder/actions/workflows/pages.yml/badge.svg)](https://github.com/03Lc/digital-governance-service-finder/actions/workflows/pages.yml)
-[![Version](https://img.shields.io/badge/version-1.9.7-6c9df5)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.9.8-6c9df5)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-75cdb3.svg)](LICENSE)
 
-**A bilingual, task-first directory for discovering public and digital government services in Nepal.**
+> **A fun student side project — built during my school/college days to experiment with ideas, test designs, learn by building and explore Nepal's digital public services.**
 
-Live demo: https://03lc.github.io/digital-governance-service-finder/
+🌐 **Live experiment:** https://03lc.github.io/digital-governance-service-finder/
 
-## Product approach
+---
 
-Citizens usually arrive with a task ("I need a passport", "Where do I check my National ID?", "How do I apply for a licence?"), not the name of the responsible ministry. The home page therefore puts search and common tasks first. Ministry information is available lower on the same page as a searchable directory; it is not a separate destination.
+## The story behind it
 
-The shortcuts reflect common public-service journeys and published research. They are not presented as a live usage ranking or official government analytics.
+GovFind Nepal is not a startup, government project, official portal or polished commercial product. It is a personal learning playground.
 
-## Features
+I wanted to test a simple idea: what if finding a government service in Nepal felt a little less confusing? So I started building a small directory, tried different layouts, played with bilingual content, experimented with a Nepal-inspired visual identity and kept improving it as I learned.
 
-- Circular government directory with exactly 18 current federal ministries/institutions, including the Office of the Prime Minister and Council of Ministers; no duplicate legacy ministries.
-- Inline institution responsibility details and official links; responsive mobile card fallback.
+Some ideas work, some need another attempt — that's part of the fun. This repository is where I keep those experiments and the things I learn along the way.
 
-- Direct task-specific links to verified government service portals where available.
-- Province and district selector for local office discovery.
-- Kaski District Administration Office service details and published passport/citizenship desk contacts.
-- Province-specific official driving-licence portals.
+**The goal is learning and exploration, not pretending to replace an official service.**
 
-- One-page, responsive experience; no separate ministry page.
-- English and Nepali interface.
-- Task-first shortcuts and searchable service catalogue.
-- Category filters and service detail dialogs.
-- Bilingual preparation notes and suggested steps.
-- Official external links; no application processing or personal-data collection.
-- Searchable federal institution directory integrated into the home page.
-- Passport cover and National ID specimen imagery with attribution in the service data and prior image notes.
+## What you can play with
 
-## Research informing the UX
+- Searchable service directory with English and Nepali content.
+- Quick shortcuts for common public-service journeys.
+- Service summaries, preparation notes and document checklists.
+- Official destination links where available.
+- Province and district based office discovery.
+- Searchable directory of Nepal's federal ministries and institutions.
+- Responsive one-page layout with a Nepal-inspired animated hero.
+- Custom logo, visual experiments and small UX improvements.
 
-- The Asia Foundation's *A Survey of the Nepali People* reports commonly accessed public services including health checkups, citizenship recommendations, land tax/revenue and identity-related services: https://asiafoundation.org/wp-content/uploads/2026/10/NPL_2025-survey-of-the-nepali-people_pdf_v4_2026-10_survey-report.pdf
-- A Kathmandu University study of 119 users of the Department of Transport Management portal found that 66.4% used it to apply for a new licence and 54.6% found information difficult to locate: https://ncci.ku.edu.np/uploads/archive/1770520471675-Digital_Friction_in_Public_Services__A_UX_Assessment_of_the_DOTM_License_Platform_in_Nepal-3-Anupama-Neupane.pdf
-- Nagarik App already aggregates multiple services; GovFind is intended to explain and direct users to official sources, not replace the app: https://play.google.com/store/apps/details?id=com.yajtech.nagarikapp
+The ministry directory currently contains 18 federal entries, including the Office of the Prime Minister and Council of Ministers. Government structures and official links can change, so the information should always be checked against current official sources.
 
-These sources inform information architecture, not claims about real-time search volume or a complete list of the most-used services.
+## Built with
 
-## Technology
+- HTML
+- CSS
+- Vanilla JavaScript
+- GitHub Pages
 
-HTML5, CSS3 and vanilla JavaScript. No build step, package manager, API key or backend is required.
+No framework, build system, backend, database or API key is required for the current static demo.
 
-## Run locally
+## Run it locally
 
 ```bash
 git clone https://github.com/03Lc/digital-governance-service-finder.git
@@ -58,49 +54,45 @@ python3 -m http.server 8000
 
 Open http://localhost:8000.
 
-## Repository structure
+## Project map
 
 ```text
 .
-├── assets/
-├── index.html
-├── styles.css
-├── services.js
-├── ministries.js
-├── app.js
-├── CHANGELOG.md
-├── CONTRIBUTING.md
-├── SECURITY.md
-├── VERSION
-└── LICENSE
+├── assets/          # Logo and project assets
+├── index.html       # Main one-page experience
+├── styles.css       # Layout, theme and animations
+├── app.js           # Search, filters and interactions
+├── services.js      # Service guide content
+├── ministries.js    # Federal institution directory
+├── CHANGELOG.md     # What changed between experiments
+├── CONTRIBUTING.md  # Notes for suggestions and contributions
+├── SECURITY.md      # Safety and reporting notes
+├── VERSION          # Current project version
+└── LICENSE          # MIT License
 ```
 
-## The ministry directory follows the Government of Nepal (Work Division) Rules, 2083, which reduced the federal structure to 18 ministries/institutions. Ministry names and official domains were checked against current government ministry websites and official references. Some legacy ministry domains may redirect or remain in use after renaming; check the destination before relying on it.\n\n## Content quality
+## Important: this is not a government website
 
-Service entries live in `services.js`; federal institution directory data lives in `ministries.js`. Before changing information, verify the official destination and avoid inventing fees, processing times, eligibility or document requirements. Add a source and date checked when updating public information.
+GovFind Nepal is an **independent student-made experiment**. It is not operated, approved, sponsored or endorsed by the Government of Nepal or any government agency.
 
-## Images
+- It does not process applications or payments.
+- It does not collect or store citizenship, National ID, passport or other identity documents.
+- Service guides are informational and may become outdated.
+- Always verify fees, requirements, eligibility and procedures with the responsible official authority.
+- Check the destination URL before entering personal information.
 
-The Passport and National ID cards use Nepal-specific document specimen imagery, not a visitor's personal document:
-- Nepal e-Passport cover: https://commons.wikimedia.org/wiki/File:NepaliEpassportcover.jpg (Kinsu08, CC BY-SA 4.0).
-- Nepal National Identity Card specimen: https://commons.wikimedia.org/wiki/File:National_Identity_Card_(Nepal).png (Government work; see file page for rights information).
-- Passport photo requirements: follow the Department of Passports' current guidance: https://nepalpassport.gov.np/en/process/what-kind-of-photo-is-required-for-the-passport.
+The Nepal emblem and government names are shown only to help identify public institutions; they do not imply affiliation or endorsement.
 
-## Privacy and limitations
+## Ideas, issues and contributions
 
-This is an independent educational project, not a government website. It does not accept applications, payments, identity numbers or document uploads. It is a guide to official sources; service rules can change and must be confirmed with the responsible authority.
+Found a broken link, typo or something worth experimenting with? Feel free to open an issue or suggest an improvement. This is a learning project, so constructive ideas are welcome. Please do not post private identity details or sensitive personal information.
 
-## Deployment
+See [CONTRIBUTING.md](CONTRIBUTING.md) for simple guidelines.
 
-GitHub Actions is configured to publish the static site to GitHub Pages. Enable **Settings → Pages → Build and deployment → GitHub Actions**, then check the Actions run.
+## Design inspiration
 
-## Design references
-
-- https://www.india.gov.in/
-- https://america.gov/
-
-These are information-architecture references only. GovFind Nepal is not affiliated with either portal.
+I looked at public information portals such as [India.gov.in](https://www.india.gov.in/) and [America.gov](https://america.gov/) for ideas about navigation and information presentation. GovFind Nepal is independently made and is not affiliated with those websites.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Released under the [MIT License](LICENSE).
