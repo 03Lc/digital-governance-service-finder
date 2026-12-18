@@ -1,0 +1,24 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output (if introduced later)
+node_modules/
+dist/
+coverage/
