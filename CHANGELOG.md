@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.5
+- Increased dark overlay and foreground text contrast over the animated Himalayan hero background.
+- Improved search field, quick-search chips and metadata readability.
+- Kept the existing animation and layout intact.
+
+
 ## 1.9.4
 - Added a Nepal-inspired animated Himalayan landscape to the hero area, with layered mountain silhouettes, drifting clouds, warm sunrise glow and a subtle Nepal flag motif.
 - Kept the hero text and service search legible with a dark cinematic overlay.
