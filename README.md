@@ -1,7 +1,7 @@
 # GovFind Nepal
 
 [![GitHub Pages](https://github.com/03Lc/digital-governance-service-finder/actions/workflows/pages.yml/badge.svg)](https://github.com/03Lc/digital-governance-service-finder/actions/workflows/pages.yml)
-[![Version](https://img.shields.io/badge/version-1.4.0-6c9df5)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.5.0-6c9df5)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-75cdb3.svg)](LICENSE)
 
 **A bilingual directory that helps people discover public and digital government services in Nepal.**
@@ -106,7 +106,14 @@ The current directory is a starter dataset. Its content should be reviewed again
 
 ## Images
 
-The current cards use remote illustrative images hosted by Unsplash. They are visual aids, not official government photographs. Image availability depends on the external host. For a production release, use appropriately licensed, optimized local assets and record attribution where required.
+The Passport and National ID service cards use Nepal-specific specimen imagery instead of generic stock photos:
+
+- **Nepal e-Passport cover:** [Wikimedia Commons file](https://commons.wikimedia.org/wiki/File:NepaliEpassportcover.jpg), by Kinsu08, licensed CC BY-SA 4.0.
+- **National Identity Card specimen:** [Wikimedia Commons file](https://commons.wikimedia.org/wiki/File:National_Identity_Card_(Nepal).png), Government work, marked public domain in Nepal.
+
+These are illustrative document images, not scans of a user's identity documents. The National ID image is a specimen layout. The passport cover image is not an application photo. Nepal's Department of Passports says applicants are generally photographed at the enrolment centre; check its [official photo guidance](https://nepalpassport.gov.np/en/process/what-kind-of-photo-is-required-for-the-passport).
+
+Other service cards continue to use illustrative remote photography. Image availability depends on the external host.
 
 ## Privacy and security
 
@@ -132,7 +139,7 @@ The current cards use remote illustrative images hosted by Unsplash. They are vi
 
 ## Project status
 
-**Version:** 1.4.0  
+**Version:** 1.5.0  
 **Status:** Educational MVP / active development  
 **Maintainer:** [03Lc](https://github.com/03Lc)
 
