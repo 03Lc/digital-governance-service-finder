@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.1] - 2026-12-19
+### Improved
+- Added compact, recognizable emoji icons and distinct accent colours for each institution node.
+- Shortened node labels for faster scanning, improved contrast and gave selected institution details a matching accent.
+
+
 ## [1.8.0] - 2026-12-19
 ### Added
 - Reintroduced the circular/radial Government of Nepal directory with a central government hub and orbiting clickable federal institutions.
