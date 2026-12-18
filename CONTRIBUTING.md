@@ -1,25 +1,28 @@
 # Contributing to GovFind Nepal
 
-Thank you for considering a contribution.
+Thanks for taking a look! This repository is a fun student side project and learning playground. Suggestions, corrections and small experiments are welcome.
 
-## Ways to contribute
-- Report broken or outdated service links.
-- Suggest corrections to English or Nepali translations.
-- Improve accessibility, mobile usability and performance.
-- Suggest new public-service categories or official resources.
+## What could help
+- Report broken or outdated public-service links.
+- Suggest clearer English or Nepali wording.
+- Improve accessibility, mobile usability or performance.
+- Share ideas for useful features or visual experiments.
 
-## Before submitting a change
-1. Check existing issues to avoid duplicate work.
-2. Keep service information neutral, clear and easy to understand.
-3. Use official government sources for procedures and requirements.
-4. Include a source URL and the date checked when changing service guidance.
-5. Never add private citizen information, identity numbers or personal documents.
+## A few ground rules
+1. Keep the project independent; never imply government endorsement.
+2. Use official sources when correcting service details.
+3. Include a source URL and the date checked for factual service changes.
+4. Do not add real people's identity numbers, passwords, private documents or other sensitive data.
+5. Keep changes understandable and avoid adding dependencies without a good reason.
 
-## Local testing
-This is a static website. Run `python3 -m http.server 8000` and open http://localhost:8000. Test search, category filters, detail dialogs, language switching, mobile layout and external links.
+## Try it locally
+
+```bash
+python3 -m http.server 8000
+```
+
+Open http://localhost:8000. Test search, filters, service dialogs, language switching, mobile layout and external links.
 
 ## Pull requests
-Describe the problem, summarize the change, list the files changed and explain how you tested it. Screenshots are welcome for visual changes.
 
-## Content standards
-GovFind Nepal is an independent educational directory. Do not imply government endorsement, guarantee eligibility or present unverified fees and procedures as definitive.
+Explain the idea, list what changed and mention what you tested. Screenshots are useful for visual changes. Small, focused contributions are easiest to review.
