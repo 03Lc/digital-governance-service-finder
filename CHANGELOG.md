@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.1
+- Removed nine unused remote service-image and alt-text fields after the image-free card redesign, reducing data size and eliminating unnecessary image dependencies.
+- Precomputed bilingual service search text once at startup instead of serializing service records on every keystroke.
+- Added versioned asset URLs to help browsers load the latest CSS and JavaScript after updates.
+- Synchronized the repository VERSION file and footer at 1.9.1.
+
 ## 1.9.0
 - Replaced large service photos with compact emoji-led service cards.
 - Added short, bilingual, action-oriented service hooks.
