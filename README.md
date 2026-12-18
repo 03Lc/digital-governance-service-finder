@@ -1,7 +1,7 @@
 # GovFind Nepal
 
 [![GitHub Pages](https://github.com/03Lc/digital-governance-service-finder/actions/workflows/pages.yml/badge.svg)](https://github.com/03Lc/digital-governance-service-finder/actions/workflows/pages.yml)
-[![Version](https://img.shields.io/badge/version-1.2.0-6c9df5)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.3.0-6c9df5)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-75cdb3.svg)](LICENSE)
 
 **A bilingual directory that helps people discover public and digital government services in Nepal.**
@@ -132,7 +132,7 @@ The current cards use remote illustrative images hosted by Unsplash. They are vi
 
 ## Project status
 
-**Version:** 1.2.0  
+**Version:** 1.3.0  
 **Status:** Educational MVP / active development  
 **Maintainer:** [03Lc](https://github.com/03Lc)
 
