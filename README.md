@@ -1,7 +1,7 @@
 # GovFind Nepal
 
 [![GitHub Pages](https://github.com/03Lc/digital-governance-service-finder/actions/workflows/pages.yml/badge.svg)](https://github.com/03Lc/digital-governance-service-finder/actions/workflows/pages.yml)
-[![Version](https://img.shields.io/badge/version-1.9.1-6c9df5)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.9.3-6c9df5)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-75cdb3.svg)](LICENSE)
 
 **A bilingual, task-first directory for discovering public and digital government services in Nepal.**
@@ -16,7 +16,7 @@ The shortcuts reflect common public-service journeys and published research. The
 
 ## Features
 
-- Circular government directory with a central Government of Nepal hub and clickable federal institution nodes.
+- Circular government directory with exactly 18 current federal ministries/institutions, including the Office of the Prime Minister and Council of Ministers; no duplicate legacy ministries.
 - Inline institution responsibility details and official links; responsive mobile card fallback.
 
 - Direct task-specific links to verified government service portals where available.
@@ -72,7 +72,7 @@ Open http://localhost:8000.
 └── LICENSE
 ```
 
-## Content quality
+## The ministry directory follows the Government of Nepal (Work Division) Rules, 2083, which reduced the federal structure to 18 ministries/institutions. Ministry names and official domains were checked against current government ministry websites and official references. Some legacy ministry domains may redirect or remain in use after renaming; check the destination before relying on it.\n\n## Content quality
 
 Service entries live in `services.js`; federal institution directory data lives in `ministries.js`. Before changing information, verify the official destination and avoid inventing fees, processing times, eligibility or document requirements. Add a source and date checked when updating public information.
 
