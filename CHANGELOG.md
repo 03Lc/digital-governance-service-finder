@@ -2,6 +2,18 @@
 
 All notable project changes are documented here. This project follows Semantic Versioning (SemVer).
 
+## [1.3.0] - 2026-12-19
+### Added
+- GitHub Pages deployment workflow and project version file.
+- Contribution, security, pull request and issue templates.
+- Project favicon, social sharing metadata and skip navigation.
+- Keyboard focus styles, reduced-motion support and image fallback.
+
+### Changed
+- Expanded professional project documentation and roadmap.
+- Improved bilingual search and footer version presentation.
+
+
 ## [1.2.0] - 2026-12-19
 ### Added
 - English and Nepali interface and bilingual service descriptions.
@@ -25,6 +37,7 @@ All notable project changes are documented here. This project follows Semantic V
 - Search, category filters and service detail dialogs.
 - Starter links to Nepal government service portals.
 
+[1.3.0]: https://github.com/03Lc/digital-governance-service-finder/releases/tag/v1.3.0
 [1.2.0]: https://github.com/03Lc/digital-governance-service-finder/releases/tag/v1.2.0
 [1.1.0]: https://github.com/03Lc/digital-governance-service-finder/releases/tag/v1.1.0
 [1.0.0]: https://github.com/03Lc/digital-governance-service-finder/releases/tag/v1.0.0
