@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.9.7
+- Fixed the brand mark by embedding the compact SVG directly in the header and footer, avoiding a separate image request for visible site branding.
+- Simplified the saved SVG logo and retained it as the browser favicon and repository asset.
+- Added consistent logo sizing and improved small-screen brand rendering.
+- Completed static checks for JavaScript syntax, local asset references, version consistency and ministry directory count.
+
+
 ## 1.9.6
 - Introduced the GovFind Nepal brand mark: a magnifying glass framing Himalayan peaks, Nepal's flag and a public-service building.
 - Replaced the placeholder letter mark in the header and footer with the new logo.
