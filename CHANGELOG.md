@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.4.0] - 2026-12-19
+### Added
+- Interactive Government of Nepal ministry directory with a radial map and mobile list.
+- English and Nepali ministry names and responsibility summaries.
+- Searchable ministry cards and official/legal reference links.
+
+### Changed
+- Updated the directory to the 18 federal institutions listed under the 2083 Work Division Rules.
+- Separated ministry structure from ministerial appointments and shared portfolios.
+
+
 All notable project changes are documented here. This project follows Semantic Versioning (SemVer).
 
 ## [1.3.0] - 2026-12-19
