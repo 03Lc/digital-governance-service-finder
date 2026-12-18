@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.8.0] - 2026-12-19
+### Added
+- Reintroduced the circular/radial Government of Nepal directory with a central government hub and orbiting clickable federal institutions.
+- Selecting an institution reveals its responsibilities and official website inline, without opening an extra GovFind page.
+- Search filters the radial directory; responsive mobile layout converts nodes into a compact two-column/one-column list.
+### Improved
+- Matched the radial directory to GovFind's navy, blue-glass cards, typography, borders and spacing.
+- Added accessible button labels, selected states and empty-search feedback.
+
+
 ## [1.7.0] - 2026-12-19
 ### Added
 - Direct links to verified task-specific government portals for passport pre-enrolment, NID status, PAN registration, driving licence portal selection and company e-service registration.
