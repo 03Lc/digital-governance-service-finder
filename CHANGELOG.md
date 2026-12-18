@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.9.2
+- Added a prominent website-identity banner inspired by public-sector transparency notices.
+- Clearly states GovFind Nepal is an independent student project, not a Government of Nepal website or an endorsed service.
+- Added an expandable "Here's how you know" panel with guidance on checking .gov.np domains, HTTPS and official destinations.
+- Added English and Nepali text and responsive, keyboard-accessible disclosure controls.
+- Versioned static assets and synchronized footer/version file.
+
 ## 1.9.1
 - Removed nine unused remote service-image and alt-text fields after the image-free card redesign, reducing data size and eliminating unnecessary image dependencies.
 - Precomputed bilingual service search text once at startup instead of serializing service records on every keystroke.
