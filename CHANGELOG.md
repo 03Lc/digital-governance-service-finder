@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.9.8
+- Reframed the project publicly as a fun, independent student side project built to experiment with ideas and learn by making.
+- Rewrote the README around the project's origin, learning goals, technology, structure, local setup and limitations.
+- Updated website About copy, footer tagline and social metadata to make the student-experiment identity clear.
+- Replaced the footer's leftover placeholder letter with the actual inline logo.
+- Clarified that the project is not an official government service and does not handle applications, payments or identity documents.
+
+
 ## 1.9.7
 - Fixed the brand mark by embedding the compact SVG directly in the header and footer, avoiding a separate image request for visible site branding.
 - Simplified the saved SVG logo and retained it as the browser favicon and repository asset.
