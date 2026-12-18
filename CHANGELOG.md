@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.9.0
+- Replaced large service photos with compact emoji-led service cards.
+- Added short, bilingual, action-oriented service hooks.
+- Removed the large image from service detail dialogs.
+- Added Nepal's national emblem to the Government directory hub and ministry cards.
+- Ministry cards now open each institution's listed official website directly in a new tab.
+- Preserved the independent-project disclaimer; the emblem is used as a visual identifier, not a claim of government affiliation.
+
 ## [1.8.1] - 2026-12-19
 ### Improved
 - Added compact, recognizable emoji icons and distinct accent colours for each institution node.
