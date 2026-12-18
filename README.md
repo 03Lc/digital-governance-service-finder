@@ -1,7 +1,7 @@
 # GovFind Nepal
 
 [![GitHub Pages](https://github.com/03Lc/digital-governance-service-finder/actions/workflows/pages.yml/badge.svg)](https://github.com/03Lc/digital-governance-service-finder/actions/workflows/pages.yml)
-[![Version](https://img.shields.io/badge/version-1.7.0-6c9df5)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.8.0-6c9df5)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-75cdb3.svg)](LICENSE)
 
 **A bilingual, task-first directory for discovering public and digital government services in Nepal.**
@@ -15,6 +15,9 @@ Citizens usually arrive with a task ("I need a passport", "Where do I check my N
 The shortcuts reflect common public-service journeys and published research. They are not presented as a live usage ranking or official government analytics.
 
 ## Features
+
+- Circular government directory with a central Government of Nepal hub and clickable federal institution nodes.
+- Inline institution responsibility details and official links; responsive mobile card fallback.
 
 - Direct task-specific links to verified government service portals where available.
 - Province and district selector for local office discovery.
