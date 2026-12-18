@@ -1,7 +1,10 @@
 # GovFind Nepal
 
+![GovFind Nepal logo](assets/govfind-logo.svg)
+
+
 [![GitHub Pages](https://github.com/03Lc/digital-governance-service-finder/actions/workflows/pages.yml/badge.svg)](https://github.com/03Lc/digital-governance-service-finder/actions/workflows/pages.yml)
-[![Version](https://img.shields.io/badge/version-1.9.4-6c9df5)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.9.6-6c9df5)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-75cdb3.svg)](LICENSE)
 
 **A bilingual, task-first directory for discovering public and digital government services in Nepal.**
