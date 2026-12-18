@@ -86,3 +86,24 @@ button{ -webkit-tap-highlight-color:transparent}
 .hub-emblem img{width:46px;height:46px;object-fit:contain;filter:drop-shadow(0 2px 5px rgba(0,0,0,.25))}
 @media(max-width:760px){.service-card{min-height:0}.service-card .card-body{padding:16px}.service-summary{min-height:0}}
 @media(max-width:480px){.service-card .card-body{padding:16px}.service-card h3{font-size:15px}}
+
+
+/* v1.9.2 — transparent website identity banner */
+.trust-banner{background:#f2f5f8;color:#202b38;border-bottom:1px solid #d5dde6;font-family:"DM Sans",sans-serif}
+.trust-banner-inner{max-width:1100px;margin:auto;padding:9px 26px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:12px}
+.trust-flag{font-size:17px;line-height:1}
+.trust-banner-title{font-weight:600;color:#253449}
+.trust-details{margin-left:auto}
+.trust-details summary{cursor:pointer;list-style:none;color:#145b9b;text-decoration:underline;text-underline-offset:3px;font-weight:700;padding:3px 0}
+.trust-details summary::-webkit-details-marker{display:none}
+.trust-details summary:after{content:"⌄";display:inline-block;margin-left:7px;text-decoration:none;transition:transform .2s}
+.trust-details[open] summary:after{transform:rotate(180deg)}
+.trust-details summary:focus-visible{outline:2px solid #087e9a;outline-offset:4px}
+.trust-panel{position:absolute;z-index:20;left:0;right:0;background:#f2f5f8;color:#202b38;border-top:1px solid #d5dde6;border-bottom:1px solid #d5dde6;box-shadow:0 12px 24px rgba(0,0,0,.15);padding:18px max(26px,calc((100% - 1100px)/2));display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.trust-panel article{display:flex;gap:13px;align-items:flex-start;max-width:520px}
+.trust-symbol{flex:0 0 34px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:18px;font-weight:700}
+.trust-info{border:1px solid #287fc1;color:#287fc1}
+.trust-lock{border:1px solid #4b963b;color:#4b963b}
+.trust-panel strong{font-size:13px;color:#1c2938}
+.trust-panel p{font-size:12px;line-height:1.6;color:#3d4b5b;margin:3px 0 0}
+@media(max-width:650px){.trust-banner-inner{padding:9px 16px;gap:7px}.trust-banner-title{font-size:11px;flex:1}.trust-details{width:100%;margin-left:26px}.trust-panel{position:static;grid-template-columns:1fr;gap:15px;padding:16px}.trust-panel article{max-width:none}}
