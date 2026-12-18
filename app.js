@@ -15,4 +15,4 @@ document.getElementById("clearFilters").addEventListener("click",()=>{activeCate
 document.getElementById("dialogClose").addEventListener("click",()=>dialog.close());dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});
 document.getElementById("languageButton").addEventListener("click",()=>{lang=lang==="en"?"ne":"en";localStorage.setItem("govfind-language",lang);renderLanguage();const year=document.getElementById("footerYear");if(year)year.textContent=new Date().getFullYear();query=search.value.trim().toLowerCase();renderServices()});
 document.addEventListener("keydown",e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==="k"){e.preventDefault();search.focus()}});
-renderLanguage();
+renderLanguage();const footerYear=document.getElementById("footerYear");if(footerYear)footerYear.textContent=new Date().getFullYear();
