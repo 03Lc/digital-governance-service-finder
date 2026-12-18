@@ -2,13 +2,15 @@ const grid=document.getElementById("serviceGrid"),filters=document.getElementByI
 let lang=localStorage.getItem("govfind-language")||"en",activeCategory="All",query="";
 const t=(en,ne)=>lang==="ne"?ne:en,field=v=>typeof v==="object"?v[lang]:v;
 const categories=["All",...new Set(SERVICES.map(s=>s.category.en))];
+// Build bilingual searchable text once instead of serializing every service on each keystroke.
+const SERVICE_SEARCH_INDEX=SERVICES.map(s=>JSON.stringify(s).toLocaleLowerCase());
 const nepCategories={"All":"सबै","Identity & travel":"पहिचान तथा यात्रा","Tax & revenue":"कर तथा राजस्व","Transport":"यातायात","Business":"व्यवसाय","Education":"शिक्षा","Local services":"स्थानीय सेवा"};
 const tasks=[{id:"passport",en:"Apply for / renew a passport",ne:"राहदानी बनाउने / नवीकरण गर्ने",icon:"🛂"},{id:"national-id",en:"Register or check National ID",ne:"राष्ट्रिय परिचयपत्र दर्ता / जाँच",icon:"🪪"},{id:"driving-licence",en:"Driving licence",ne:"सवारी चालक अनुमतिपत्र",icon:"🚘"},{id:"pan",en:"PAN and tax services",ne:"PAN तथा कर सेवा",icon:"🧾"},{id:"citizenship-info",en:"Citizenship information",ne:"नागरिकतासम्बन्धी जानकारी",icon:"📄"},{id:"local-government",en:"Find local services",ne:"स्थानीय सेवा खोज्नुहोस्",icon:"🏛️"}];
 function escapeHtml(v){return String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function renderTasks(){const el=document.getElementById("taskGrid");el.innerHTML="";tasks.forEach(task=>{const b=document.createElement("button");b.className="task-card";b.type="button";b.innerHTML='<span class="task-icon">'+task.icon+'</span><span>'+escapeHtml(t(task.en,task.ne))+'</span><span class="task-arrow">↗</span>';b.addEventListener("click",()=>openService(task.id));el.appendChild(b);});}
 function renderFilters(){filters.innerHTML="";categories.forEach(cat=>{const b=document.createElement("button");b.type="button";b.className="category-btn"+(activeCategory===cat?" active":"");b.textContent=lang==="ne"?(nepCategories[cat]||cat):cat;b.addEventListener("click",()=>{activeCategory=cat;renderFilters();renderServices();});filters.appendChild(b);});}
 function renderServices(){
- const list=SERVICES.filter(s=>(activeCategory==="All"||s.category.en===activeCategory)&&JSON.stringify(s).toLowerCase().includes(query));
+ const list=SERVICES.filter((s,i)=>(activeCategory==="All"||s.category.en===activeCategory)&&SERVICE_SEARCH_INDEX[i].includes(query));
  const hooks={
   passport:["Your next trip starts here","तपाईंको अर्को यात्रा यहीँबाट"],
   "national-id":["Your identity, made simpler","तपाईंको परिचय, अझ सहज"],
