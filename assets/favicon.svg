@@ -1,6 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8bb9ff"/><stop offset="1" stop-color="#62d9c1"/></linearGradient></defs>
-  <rect width="64" height="64" rx="16" fill="#101d30"/>
-  <path d="M32 7 54 19.5v25L32 57 10 44.5v-25z" fill="url(#g)"/>
-  <path d="M41 23a14 14 0 1 0 2 17h-9v-7h17v3a19 19 0 1 1-5-17z" fill="#102039"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">GovFind Nepal logo</title>
+<defs>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fbff"/><stop offset=".55" stop-color="#9ec8ff"/><stop offset="1" stop-color="#5f9be8"/></linearGradient>
+ <linearGradient id="mount" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d9efff"/><stop offset="1" stop-color="#3d76bd"/></linearGradient>
+ <clipPath id="lens"><circle cx="54" cy="53" r="39"/></clipPath>
+</defs>
+<circle cx="54" cy="53" r="46" fill="#0b1b35" stroke="url(#glass)" stroke-width="7"/>
+<g clip-path="url(#lens)">
+ <rect x="12" y="12" width="84" height="82" fill="#103d79"/>
+ <path d="M7 65 31 37l15 17 15-22 39 40v27H7Z" fill="url(#mount)"/>
+ <path d="m9 73 23-18 14 14 15-13 35 22v19H9Z" fill="#173f72"/>
+ <path d="M51 33V19h3v14" stroke="#eaf4ff" stroke-width="2"/>
+ <path d="M55 20 74 27 55 35Z" fill="#dc2638" stroke="#fff" stroke-width="1"/>
+ <path d="M55 35 76 43 55 51Z" fill="#dc2638" stroke="#fff" stroke-width="1"/>
+ <path d="m64 28 2 3-2 3-2-3Z M65 39l2 3-2 3-2-3Z" fill="#fff"/>
+ <path d="M27 72h53v5H27zM33 63h41v9H33zM39 56h29l-5-6H44z" fill="#f3f8ff"/>
+ <path d="M39 77v11h5V77m9 0v11h5V77m9 0v11h5V77" fill="#f3f8ff"/>
+ <path d="M24 90h59" stroke="#f3f8ff" stroke-width="4"/>
+</g>
+<path d="M17 80c8 15 26 22 45 20 12-1 22-7 29-15" fill="none" stroke="#e5283e" stroke-width="8" stroke-linecap="round"/>
+<path d="M80 99 107 119" stroke="url(#glass)" stroke-width="15" stroke-linecap="round"/>
+<path d="M80 99 107 119" stroke="#dcecff" stroke-width="5" stroke-linecap="round"/>
 </svg>
