@@ -7,14 +7,14 @@
 <title>GovFind Nepal — Government Services at Your Fingertips</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="./assets/govfind-nepal-hero.webp?v=1.9.8-option-c"><link rel="stylesheet" href="styles.css?v=1.9.8-repair"><link rel="icon" href="assets/govfind-logo.svg?v=1.9.8-repair" type="image/svg+xml">
+<link rel="preload" as="image" href="./assets/govfind-nepal-hero.webp?v=1.9.8-option-c"><link rel="preload" as="image" href="assets/govfind-traditional-hero.webp?v=1.9.8-traditional"><link rel="stylesheet" href="styles.css?v=1.9.8-traditional"><link rel="icon" href="assets/govfind-logo.svg?v=1.9.8-repair" type="image/svg+xml">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a><div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
 <section class="trust-banner" aria-label="Website identity notice">
  <div class="trust-banner-inner">
   <span class="trust-flag" aria-hidden="true">🇳🇵</span>
-  <span class="trust-banner-title" data-en="An independent student project for finding Nepal public services" data-ne="नेपालका सार्वजनिक सेवाहरू खोज्न बनाइएको स्वतन्त्र विद्यार्थी परियोजना">An independent student project for finding Nepal public services</span>
+  <span class="trust-banner-title" data-en="An independent student project for finding Nepal public services" data-ne="नेपालका सार्वजनिक सेवाहरू खोज्न बनाइएको स्वतन्त्र विद्यार्थी परियोजना">An independent student project for Nepal public services</span>
   <details class="trust-details">
    <summary><span data-en="Here's how you know" data-ne="यसरी पहिचान गर्नुहोस्">Here's how you know</span></summary>
    <div class="trust-panel">
@@ -26,12 +26,12 @@
 </section>
 <header class="topbar">
  <a class="brand" href="#main-content" aria-label="GovFind Nepal home">
-  <img class="brand-crest" src="assets/govfind-logo.svg?v=1.9.8-option-c" alt="GovFind Nepal logo">
+  <img class="brand-crest" src="assets/govfind-logo.svg?v=1.9.8-traditional" alt="GovFind Nepal logo">
   <span>GovFind <span class="brand-light">Nepal</span></span>
  </a>
  <nav aria-label="Main navigation">
-  <a class="home-link" href="#main-content" aria-label="Home" title="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z" fill="currentColor"/><path d="M2 10 12 2l10 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></a>
-  <a href="#services" data-en="Services" data-ne="सेवाहरू">Services</a>
+  <a class="home-link active" href="#main-content" aria-label="Home" title="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z" fill="currentColor"/><path d="M2 10 12 2l10 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></a>
+  <a href="#services" data-en="Services" data-ne="सेवाहरू">Services <span class="nav-caret">⌄</span></a>
   <a href="#locations" data-en="Office Finder" data-ne="कार्यालय खोजी">Office Finder</a>
   <a href="#government" data-en="Government Directory" data-ne="सरकारी निर्देशिका">Government Directory</a>
   <a href="#about" data-en="About" data-ne="परिचय">About</a>
@@ -40,7 +40,7 @@
 </header>
 <main id="main-content">
 <section class="hero" aria-label="GovFind Nepal public service finder">
- <img class="hero-background" src="./assets/govfind-nepal-hero.webp?v=1.9.8-repair" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
+ <img class="hero-background" src="assets/govfind-traditional-hero.webp?v=1.9.8-traditional" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
  <div class="hero-content">
   <div class="hero-eyebrow" data-en="Explore • Prepare • Access" data-ne="खोज्नुहोस् • तयारी गर्नुहोस् • पहुँच पाउनुहोस्">Explore • Prepare • Access</div>
   <h1 data-en="Government Services<br>at Your Fingertips" data-ne="सरकारी सेवाहरू<br>अब तपाईंको हातमै">Government Services<br>at Your Fingertips</h1>
@@ -51,8 +51,28 @@
    <button id="heroSearchButton" type="submit" data-en="Search" data-ne="खोज्नुहोस्">Search</button>
   </form>
  </div>
- <div class="hero-tagline" aria-hidden="true">A Digital<br>Nepal for All</div>
+</section>
+<section class="quick-services" aria-label="Popular government services">
+ <div class="carved-divider">
+  <span class="carved-divider-line" aria-hidden="true"></span>
+  <a href="#locations" class="find-nearby-ribbon"><span aria-hidden="true">📍</span><span data-en="Find Service Near You" data-ne="आफ्नो नजिकको सेवा खोज्नुहोस्">Find Service Near You</span><span aria-hidden="true">›</span></a>
+  <span class="carved-divider-line" aria-hidden="true"></span>
+ </div>
  <div class="task-grid" id="taskGrid" aria-label="Common government services"></div>
+</section>
+<section class="feature-panels" aria-label="Explore government institutions and nearby offices">
+ <a class="feature-panel government-feature" href="#government">
+  <span class="feature-art temple-feature-art" aria-hidden="true">
+   <svg viewBox="0 0 240 150" role="presentation"><path d="M12 139h216M32 133 120 103l88 30H32Zm18-32h140M39 101l81-25 81 25H39Zm28-26h106M61 75l59-24 59 24H61Zm46-24h27V32h-27zM99 32h36l-18-25zM45 133V102h150v31" fill="#8d3f28" stroke="#62301f" stroke-width="4" stroke-linejoin="round"/><path d="M81 133v-28h20v28m38 0v-28h20v28M105 101V79h13v22m17 0V79h13v22" fill="#f7e6c8" stroke="#7d3626" stroke-width="2"/><path d="M120 8v-7" stroke="#bd8d39" stroke-width="4" stroke-linecap="round"/></svg>
+  </span>
+  <span class="feature-copy"><strong data-en="Government Directory" data-ne="सरकारी निर्देशिका">Government Directory</strong><small data-en="Browse all government institutions and their services." data-ne="सबै सरकारी निकाय र तिनका सेवाहरू हेर्नुहोस्।">Browse all government institutions and their services.</small><span class="feature-cta" data-en="Explore Directory" data-ne="निर्देशिका हेर्नुहोस्">Explore Directory <span aria-hidden="true">→</span></span></span>
+ </a>
+ <a class="feature-panel office-feature" href="#locations">
+  <span class="feature-art map-feature-art" aria-hidden="true">
+   <svg viewBox="0 0 240 150" role="presentation"><path d="m17 87 82-45 122 29-82 48z" fill="#d7e7e6" stroke="#5f8e91" stroke-width="4" stroke-linejoin="round"/><path d="m57 65 104 25m-65-48 6 73m63-59 4 49" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M126 14c-20 0-36 16-36 36 0 28 36 70 36 70s36-42 36-70c0-20-16-36-36-36Z" fill="#bf1e32" stroke="#7f1424" stroke-width="4"/><circle cx="126" cy="50" r="13" fill="#fff3dc" stroke="#7f1424" stroke-width="3"/></svg>
+  </span>
+  <span class="feature-copy"><strong data-en="Find Office Near You" data-ne="आफ्नो नजिकको कार्यालय खोज्नुहोस्">Find Office Near You</strong><small data-en="Locate government offices in your province and district." data-ne="आफ्नो प्रदेश र जिल्लामा सरकारी कार्यालय पत्ता लगाउनुहोस्।">Locate government offices in your province and district.</small><span class="feature-cta" data-en="Find Offices" data-ne="कार्यालय खोज्नुहोस्">Find Offices <span aria-hidden="true">→</span></span></span>
+ </a>
 </section>
 <section class="service-section" id="services">
 <div class="heritage-ridge" aria-hidden="true">
@@ -131,5 +151,5 @@
 </main>
 <footer><a class="brand footer-brand" href="#"><img class="brand-crest" src="assets/govfind-logo.svg?v=1.9.8-option-c" alt="GovFind Nepal logo"><span>GovFind<span class="brand-light"> Nepal</span></span></a><span class="footer-note">A fun student side project · Built to experiment, learn and test ideas.</span><span class="footer-meta">Version <a href="CHANGELOG.md">1.9.8</a> · <span id="footerYear">2026</span></span><a href="#main-content">Back to top ↑</a></footer>
 <dialog id="serviceDialog" class="service-dialog"><button class="dialog-close" id="dialogClose" aria-label="Close">×</button><div id="dialogContent"></div></dialog>
-<script src="assets/service-media/manifest.js?v=1.9.8-repair"></script><script src="services.js?v=1.9.8-repair"></script><script src="ministries.js?v=1.9.8-repair"></script><script src="app.js?v=1.9.8-repair"></script>
+<script src="assets/service-media/manifest.js?v=1.9.8-traditional"></script><script src="services.js?v=1.9.8-traditional"></script><script src="ministries.js?v=1.9.8-traditional"></script><script src="app.js?v=1.9.8-traditional"></script>
 </body></html>

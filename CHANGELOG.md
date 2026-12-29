@@ -1,6 +1,8 @@
 # Changelog
 
 ## 1.9.8
+- Rebuilt the homepage to match the selected Newari-inspired mockup: slim notice, translucent navigation, panoramic Himalayan/pagoda hero, carved divider, six illustrated service arches and paired directory/office feature panels.
+- Extended the same carved-wood and parchment visual system across directory, office finder, government listings and service-guide cards.
 - Fixed the hero-photo stacking order so the Himalayan background renders behind hero content.
 - Slimmed the independent-project identity strip and adjusted navigation offset.
 - Redesigned the local office finder and federal directory into compact responsive layouts.

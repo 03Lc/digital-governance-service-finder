@@ -6,23 +6,23 @@ const categories=["All",...new Set(SERVICES.map(s=>s.category.en))];
 const SERVICE_SEARCH_INDEX=SERVICES.map(s=>JSON.stringify(s).toLocaleLowerCase());
 const nepCategories={"All":"सबै","Identity & travel":"पहिचान तथा यात्रा","Tax & revenue":"कर तथा राजस्व","Transport":"यातायात","Business":"व्यवसाय","Education":"शिक्षा","Local services":"स्थानीय सेवा"};
 const tasks=[
-{id:"passport",short:"Passport",shortNe:"राहदानी",icon:"🛂"},
-{id:"national-id",short:"National ID",shortNe:"राष्ट्रिय परिचयपत्र",icon:"🪪"},
-{id:"driving-licence",short:"Driving Licence",shortNe:"सवारी चालक अनुमतिपत्र",icon:"🚘"},
-{id:"pan",short:"PAN / Tax",shortNe:"PAN / कर",icon:"💰"},
-{id:"citizenship-info",short:"Citizenship",shortNe:"नागरिकता",icon:"📋"},
-{id:"local-government",short:"Local Services",shortNe:"स्थानीय सेवा",icon:"🏠"}
+{id:"passport",short:"Passport Services",shortNe:"राहदानी सेवा",description:"Information about applying for or renewing a passport.",descriptionNe:"राहदानी बनाउन वा नवीकरण गर्न आवश्यक जानकारी।",icon:"📕"},
+{id:"national-id",short:"National Identity Card (NID)",shortNe:"राष्ट्रिय परिचयपत्र",description:"Find information about National Identity Card.",descriptionNe:"राष्ट्रिय परिचयपत्रसम्बन्धी जानकारी पाउनुहोस्।",icon:"🪪"},
+{id:"driving-licence",short:"Driving Licence Services",shortNe:"सवारी चालक अनुमतिपत्र",description:"Learn about driving licence applications and renewals.",descriptionNe:"सवारी चालक अनुमतिपत्र आवेदन र नवीकरणबारे जान्नुहोस्।",icon:"🚘"},
+{id:"pan",short:"PAN / Tax",shortNe:"PAN / कर",description:"Information about PAN and taxpayer services.",descriptionNe:"PAN तथा करदाताका सेवाबारे जानकारी।",icon:"💰"},
+{id:"citizenship-info",short:"Citizenship",shortNe:"नागरिकता",description:"Apply for and learn about citizenship services.",descriptionNe:"नागरिकता सेवाका लागि प्रक्रिया र जानकारी।",icon:"🏠"},
+{id:"local-government",short:"Local Services",shortNe:"स्थानीय सेवा",description:"Find local government services in your area.",descriptionNe:"आफ्नो क्षेत्रका स्थानीय सरकारी सेवाहरू खोज्नुहोस्।",icon:"🏛️"}
 ]
 function escapeHtml(v){return String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function renderTasks(){
  const el=document.getElementById("taskGrid");
  el.innerHTML="";
- tasks.forEach(task=>{
+ tasks.forEach((task,index)=>{
   const b=document.createElement("button");
-  b.className="task-card";
+  b.className="task-card task-card-"+(index+1);
   b.type="button";
   b.setAttribute("aria-label",t(task.short,task.shortNe));
-  b.innerHTML='<span class="task-icon" aria-hidden="true">'+task.icon+'</span><span class="task-label">'+escapeHtml(t(task.short,task.shortNe))+'</span>';
+  b.innerHTML='<span class="task-icon" aria-hidden="true">'+task.icon+'</span><span class="task-label">'+escapeHtml(t(task.short,task.shortNe))+'</span><span class="task-description">'+escapeHtml(t(task.description,task.descriptionNe))+'</span><span class="task-arrow" aria-hidden="true">→</span>';
   b.addEventListener("click",()=>openService(task.id));
   el.appendChild(b);
  });
