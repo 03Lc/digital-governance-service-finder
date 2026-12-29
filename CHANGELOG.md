@@ -1,6 +1,8 @@
 # Changelog
 
 ## 1.9.8
+- Refined the landing page to the selected Himalayan Civic Editorial direction, with a directly rendered hero photograph and Newari-inspired pagoda skyline divider.
+- Rebuilt all service cards with one consistent arched-top template, aligned content and stronger accessible contrast; category colours vary without changing card geometry.
 - Applied the supplied GovFind Nepal mountain-and-magnifier logo to the header, footer, brand favicon and directory hub.
 - Unified the full single-page experience around the logo's cyan and navy, with Nepal-inspired terracotta, jade, marigold and carved-wood accents.
 - Reworked service cards into distinct colour families, refreshed office and ministry directories, and styled guides, steps, notices and footer consistently.

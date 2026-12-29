@@ -774,3 +774,136 @@ footer>a:last-child{color:#ffcf77}
  .trust-banner-title{font-size:11px;max-width:42vw}
  .trust-details summary{font-size:10px;padding:5px 6px}
 }
+
+
+/* Option C — Himalayan Civic Editorial: visible hero photo + uniform arched cards */
+.hero{
+ position:relative;isolation:isolate;overflow:hidden;
+ background:#dbe6e9!important;background-image:none!important;
+}
+.hero-background{
+ position:absolute!important;inset:0!important;z-index:-2!important;
+ display:block!important;visibility:visible!important;opacity:1!important;
+ width:100%!important;height:100%!important;max-width:none!important;
+ object-fit:cover!important;object-position:center 43%!important;
+ pointer-events:none!important;
+}
+.hero:before{
+ content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;
+ background:
+  linear-gradient(90deg,rgba(248,245,235,.84) 0%,rgba(248,245,235,.62) 31%,rgba(248,245,235,.12) 58%,rgba(8,34,45,.05) 100%),
+  linear-gradient(0deg,rgba(7,31,44,.28) 0%,transparent 36%);
+}
+.hero-content{position:relative;z-index:3}
+.hero-tagline{z-index:3}
+.task-grid{z-index:4}
+.hero:after{z-index:2}
+@media(max-width:760px){
+ .hero-background{object-position:66% 43%!important}
+ .hero:before{
+  background:linear-gradient(90deg,rgba(248,245,235,.88),rgba(248,245,235,.56) 57%,rgba(8,34,45,.08)),
+             linear-gradient(0deg,rgba(7,31,44,.35),transparent 45%);
+ }
+}
+
+/* Nepalese pagoda skyline separator from the hero into the service directory */
+.service-section{position:relative;padding-top:20px!important}
+.heritage-ridge{
+ height:104px;width:100%;margin:0 0 4px;overflow:hidden;pointer-events:none;
+ background:linear-gradient(180deg,rgba(229,239,239,.1),rgba(245,240,232,.96));
+}
+.heritage-ridge svg{display:block;width:100%;height:100%}
+.ridge-hill{fill:#5b788a;opacity:.12}
+.ridge-temple{fill:#17445c;opacity:.21}
+.service-section .section-heading{position:relative;z-index:1}
+@media(max-width:760px){.heritage-ridge{height:72px;margin-bottom:0}}
+
+/* Option C service cards: same arch, geometry, spacing and hierarchy for every service */
+.service-grid{
+ display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ align-items:stretch;gap:20px!important;
+}
+.service-card{
+ --service-accent:#176d92;--service-surface:#edf7fb;--service-arch:#d8edf5;
+ position:relative;isolation:isolate;overflow:hidden;
+ display:flex!important;flex-direction:column!important;align-items:stretch;
+ min-width:0;min-height:356px;height:100%;padding:0!important;
+ border:1px solid color-mix(in srgb,var(--service-accent) 27%,#fff)!important;
+ border-radius:17px!important;border-top:1px solid color-mix(in srgb,var(--service-accent) 27%,#fff)!important;
+ background:var(--service-surface)!important;color:#102f47!important;
+ text-align:center;box-shadow:0 9px 25px rgba(31,55,66,.075);
+ transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.service-card::before{content:none!important}
+.service-card::after{
+ content:"";position:absolute;left:15px;right:15px;bottom:8px;height:3px;
+ opacity:.55;background:repeating-linear-gradient(90deg,var(--service-accent) 0 7px,transparent 7px 12px);
+}
+.service-card:hover{
+ transform:translateY(-4px);border-color:var(--service-accent)!important;
+ box-shadow:0 17px 32px rgba(26,49,61,.14);
+}
+.service-card:focus-visible{outline:3px solid var(--service-accent);outline-offset:4px}
+.service-card-arch{
+ position:relative;isolation:isolate;flex:0 0 130px;height:130px;
+ margin:0;display:grid;place-items:center;overflow:hidden;
+ border-radius:50% 50% 0 0 / 84% 84% 0 0;
+ background:var(--service-arch);
+ border-bottom:1px solid color-mix(in srgb,var(--service-accent) 26%,transparent);
+}
+.service-card-arch:before{
+ content:"";position:absolute;inset:9px 14px 7px;z-index:-1;
+ border:1px solid color-mix(in srgb,var(--service-accent) 25%,transparent);
+ border-radius:50% 50% 0 0 / 84% 84% 0 0;
+}
+.service-card-arch:after{
+ content:"";position:absolute;left:22%;right:22%;bottom:0;height:2px;
+ background:color-mix(in srgb,var(--service-accent) 30%,transparent);
+}
+.service-card .service-icon{
+ width:58px;height:58px;display:grid;place-items:center;
+ border:1px solid rgba(255,255,255,.82);border-radius:50%;
+ background:rgba(255,255,255,.78);color:var(--service-accent);
+ font-size:30px;line-height:1;box-shadow:0 5px 16px rgba(21,48,59,.1);
+}
+.service-card .card-body{
+ flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;
+ padding:17px 22px 24px!important;
+}
+.service-card .service-kicker{
+ color:var(--service-accent);font-size:9px;font-weight:850;
+ letter-spacing:1.4px;line-height:1.2;margin:0 0 9px;
+}
+.service-card h3{
+ width:100%;min-height:46px;display:flex;align-items:center;justify-content:center;
+ margin:0 0 9px;color:#102f47!important;
+ font:800 17px/1.28 Manrope,sans-serif;letter-spacing:-.35px;
+}
+.service-card .service-summary{
+ flex:1;width:100%;max-width:310px;margin:0 auto 18px;
+ color:#344f60!important;font:500 12px/1.65 "DM Sans",sans-serif;
+}
+.service-card .card-meta{
+ display:flex;justify-content:center;align-items:center;gap:8px;
+ width:100%;margin:auto 0 0;padding-top:13px;
+ border-top:1px solid color-mix(in srgb,var(--service-accent) 22%,transparent);
+ color:var(--service-accent)!important;font:850 10px/1.25 "DM Sans",sans-serif;
+ letter-spacing:.8px;text-transform:uppercase;
+}
+.service-card .card-meta span{font-size:15px;line-height:1}
+.service-card:nth-child(6n+1){--service-accent:#126e98;--service-surface:#edf7fb;--service-arch:#d5edf7}
+.service-card:nth-child(6n+2){--service-accent:#286c51;--service-surface:#eff7ef;--service-arch:#dceede}
+.service-card:nth-child(6n+3){--service-accent:#8a5d10;--service-surface:#fff7e5;--service-arch:#f5e6bd}
+.service-card:nth-child(6n+4){--service-accent:#a94736;--service-surface:#fff0eb;--service-arch:#f4dcd4}
+.service-card:nth-child(6n+5){--service-accent:#62508c;--service-surface:#f4f0fb;--service-arch:#e5ddf4}
+.service-card:nth-child(6n){--service-accent:#176f78;--service-surface:#eaf7f6;--service-arch:#d0ece9}
+@media(max-width:950px){
+ .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:620px){
+ .service-grid{grid-template-columns:1fr!important;gap:15px!important}
+ .service-card{min-height:325px}
+ .service-card-arch{flex-basis:116px;height:116px}
+ .service-card .card-body{padding:15px 20px 22px!important}
+}
+@media(prefers-reduced-motion:reduce){.service-card{transition:none!important}}

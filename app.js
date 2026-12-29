@@ -45,7 +45,7 @@ function renderServices(){
  list.forEach(s=>{
   const card=document.createElement("button");card.type="button";card.className="service-card";card.dataset.service=s.id;card.setAttribute("aria-label",field(s.name)+" — "+t("Open service guide","सेवा मार्गदर्शिका खोल्नुहोस्"));
   const hook=hooks[s.id]||["A clearer way to get started","सुरु गर्न अझ सहज तरिका"];
-  card.innerHTML='<div class="card-body"><div class="card-top"><span class="service-icon">'+s.icon+'</span><span class="tag">'+escapeHtml(field(s.category))+'</span><span class="arrow">↗</span></div><span class="service-kicker">'+t("YOUR SERVICE GUIDE","सेवा मार्गदर्शिका")+'</span><h3>'+escapeHtml(field(s.name))+'</h3><p class="service-hook">'+escapeHtml(t(hook[0],hook[1]))+'</p><p class="service-summary">'+escapeHtml(field(s.summary))+'</p><div class="card-meta">'+t("EXPLORE THE GUIDE","विवरण हेर्नुहोस्")+' ↗</div></div>';
+  card.innerHTML='<div class="service-card-arch"><span class="service-icon" aria-hidden="true">'+s.icon+'</span></div><div class="card-body"><span class="service-kicker">'+t("YOUR SERVICE GUIDE","सेवा मार्गदर्शिका")+'</span><h3>'+escapeHtml(field(s.name))+'</h3><p class="service-summary">'+escapeHtml(field(s.summary))+'</p><div class="card-meta">'+t("EXPLORE THE GUIDE","विवरण हेर्नुहोस्")+' <span aria-hidden="true">→</span></div></div>'
   card.addEventListener("click",()=>openService(s.id));grid.appendChild(card);
  });
  document.getElementById("serviceCount").textContent=SERVICES.length;document.getElementById("emptyState").hidden=list.length!==0;
