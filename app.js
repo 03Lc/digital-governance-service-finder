@@ -22,7 +22,9 @@ function renderTasks(){
   b.className="task-card task-card-"+(index+1);
   b.type="button";
   b.setAttribute("aria-label",t(task.short,task.shortNe));
-  b.innerHTML='<span class="task-icon" aria-hidden="true">'+task.icon+'</span><span class="task-label">'+escapeHtml(t(task.short,task.shortNe))+'</span><span class="task-description">'+escapeHtml(t(task.description,task.descriptionNe))+'</span><span class="task-arrow" aria-hidden="true">→</span>';
+  b.innerHTML='<span class="task-art"><img src="assets/service-icons/'+task.id+'.svg?v=1.9.8-traditional" alt="" loading="lazy" decoding="async"><span class="task-icon-fallback" aria-hidden="true">'+task.icon+'</span></span><span class="task-label">'+escapeHtml(t(task.short,task.shortNe))+'</span><span class="task-description">'+escapeHtml(t(task.description,task.descriptionNe))+'</span><span class="task-arrow" aria-hidden="true">→</span>';
+  const art=b.querySelector(".task-art img");
+  if(art)art.addEventListener("error",()=>b.classList.add("art-fallback"));
   b.addEventListener("click",()=>openService(task.id));
   el.appendChild(b);
  });

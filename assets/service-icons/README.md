@@ -1,0 +1,2 @@
+# Service icons
+Locally created SVG illustrations used by the six home quick-access cards. These are decorative service-category symbols, not replicas of official identity documents. The Passport and National ID cards in the service directory continue to use the separately credited public image references and local fallback assets.
