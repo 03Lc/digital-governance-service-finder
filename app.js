@@ -5,9 +5,28 @@ const categories=["All",...new Set(SERVICES.map(s=>s.category.en))];
 // Build bilingual searchable text once instead of serializing every service on each keystroke.
 const SERVICE_SEARCH_INDEX=SERVICES.map(s=>JSON.stringify(s).toLocaleLowerCase());
 const nepCategories={"All":"सबै","Identity & travel":"पहिचान तथा यात्रा","Tax & revenue":"कर तथा राजस्व","Transport":"यातायात","Business":"व्यवसाय","Education":"शिक्षा","Local services":"स्थानीय सेवा"};
-const tasks=[{id:"passport",en:"Apply for / renew a passport",ne:"राहदानी बनाउने / नवीकरण गर्ने",icon:"🛂"},{id:"national-id",en:"Register or check National ID",ne:"राष्ट्रिय परिचयपत्र दर्ता / जाँच",icon:"🪪"},{id:"driving-licence",en:"Driving licence",ne:"सवारी चालक अनुमतिपत्र",icon:"🚘"},{id:"pan",en:"PAN and tax services",ne:"PAN तथा कर सेवा",icon:"🧾"},{id:"citizenship-info",en:"Citizenship information",ne:"नागरिकतासम्बन्धी जानकारी",icon:"📄"},{id:"local-government",en:"Find local services",ne:"स्थानीय सेवा खोज्नुहोस्",icon:"🏛️"}];
+const tasks=[
+{id:"passport",short:"Passport",shortNe:"राहदानी",icon:"🛂"},
+{id:"national-id",short:"National ID",shortNe:"राष्ट्रिय परिचयपत्र",icon:"🪪"},
+{id:"driving-licence",short:"Driving Licence",shortNe:"सवारी चालक अनुमतिपत्र",icon:"🚘"},
+{id:"pan",short:"PAN / Tax",shortNe:"PAN / कर",icon:"💰"},
+{id:"citizenship-info",short:"Citizenship",shortNe:"नागरिकता",icon:"📋"},
+{id:"local-government",short:"Local Services",shortNe:"स्थानीय सेवा",icon:"🏠"}
+]
 function escapeHtml(v){return String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function renderTasks(){const el=document.getElementById("taskGrid");el.innerHTML="";tasks.forEach(task=>{const b=document.createElement("button");b.className="task-card";b.type="button";b.innerHTML='<span class="task-icon">'+task.icon+'</span><span>'+escapeHtml(t(task.en,task.ne))+'</span><span class="task-arrow">↗</span>';b.addEventListener("click",()=>openService(task.id));el.appendChild(b);});}
+function renderTasks(){
+ const el=document.getElementById("taskGrid");
+ el.innerHTML="";
+ tasks.forEach(task=>{
+  const b=document.createElement("button");
+  b.className="task-card";
+  b.type="button";
+  b.setAttribute("aria-label",t(task.short,task.shortNe));
+  b.innerHTML='<span class="task-icon" aria-hidden="true">'+task.icon+'</span><span class="task-label">'+escapeHtml(t(task.short,task.shortNe))+'</span>';
+  b.addEventListener("click",()=>openService(task.id));
+  el.appendChild(b);
+ });
+}
 function renderFilters(){filters.innerHTML="";categories.forEach(cat=>{const b=document.createElement("button");b.type="button";b.className="category-btn"+(activeCategory===cat?" active":"");b.textContent=lang==="ne"?(nepCategories[cat]||cat):cat;b.addEventListener("click",()=>{activeCategory=cat;renderFilters();renderServices();});filters.appendChild(b);});}
 function renderServices(){
  const list=SERVICES.filter((s,i)=>(activeCategory==="All"||s.category.en===activeCategory)&&SERVICE_SEARCH_INDEX[i].includes(query));
@@ -81,7 +100,8 @@ Object.keys(DISTRICTS).forEach(p=>{const o=document.createElement("option");o.va
 provinceSelect.addEventListener("change",()=>{const p=provinceSelect.value;fillSelect(districtSelect,p?DISTRICTS[p]:[],t("Choose district","जिल्ला छान्नुहोस्"));districtSelect.disabled=!p;renderLocation();});
 districtSelect.addEventListener("change",renderLocation);
 
-function renderLanguage(){document.documentElement.lang=lang;const chosenProvince=provinceSelect.value,chosenDistrict=districtSelect.value;fillSelect(provinceSelect,Object.keys(DISTRICTS),t("Choose province","प्रदेश छान्नुहोस्"));provinceSelect.value=chosenProvince;fillSelect(districtSelect,chosenProvince?DISTRICTS[chosenProvince]:[],t("Choose district","जिल्ला छान्नुहोस्"));districtSelect.disabled=!chosenProvince;districtSelect.value=chosenDistrict;document.getElementById("languageButton").textContent=lang==="en"?"नेपाली":"English";document.getElementById("languageButton").setAttribute("aria-label",t("Switch language to Nepali","Switch language to English"));document.querySelectorAll("[data-en][data-ne]").forEach(el=>el.innerHTML=el.dataset[lang]);search.placeholder=t("Try “renew passport” or “check NID”...","“राहदानी नवीकरण” वा “NID जाँच” खोज्नुहोस्...");document.getElementById("ministrySearch").placeholder=t("Search ministries or responsibilities...","मन्त्रालय वा जिम्मेवारी खोज्नुहोस्...");renderTasks();renderFilters();renderServices();renderMinistries();if(provinceSelect.value){fillSelect(districtSelect,DISTRICTS[provinceSelect.value],t("Choose district","जिल्ला छान्नुहोस्"));districtSelect.disabled=false;}renderLocation();}
+function renderLanguage(){document.documentElement.lang=lang;const chosenProvince=provinceSelect.value,chosenDistrict=districtSelect.value;fillSelect(provinceSelect,Object.keys(DISTRICTS),t("Choose province","प्रदेश छान्नुहोस्"));provinceSelect.value=chosenProvince;fillSelect(districtSelect,chosenProvince?DISTRICTS[chosenProvince]:[],t("Choose district","जिल्ला छान्नुहोस्"));districtSelect.disabled=!chosenProvince;districtSelect.value=chosenDistrict;document.getElementById("languageButton").innerHTML=lang==="en"?"<strong>EN</strong><span aria-hidden=\"true\">|</span><span>नेपाली</span>":"<span>EN</span><span aria-hidden=\"true\">|</span><strong>नेपाली</strong>";document.getElementById("languageButton").setAttribute("aria-label",t("Switch language to Nepali","Switch language to English"));document.querySelectorAll("[data-en][data-ne]").forEach(el=>el.innerHTML=el.dataset[lang]);search.placeholder=t("Search services in English or नेपाली...","अङ्ग्रेजी वा नेपालीमा सेवा खोज्नुहोस्...");document.getElementById("ministrySearch").placeholder=t("Search ministries or responsibilities...","मन्त्रालय वा जिम्मेवारी खोज्नुहोस्...");renderTasks();renderFilters();renderServices();renderMinistries();if(provinceSelect.value){fillSelect(districtSelect,DISTRICTS[provinceSelect.value],t("Choose district","जिल्ला छान्नुहोस्"));districtSelect.disabled=false;}renderLocation();}
+document.getElementById("heroSearchForm").addEventListener("submit",e=>{e.preventDefault();query=search.value.trim().toLowerCase();renderServices();document.getElementById("services").scrollIntoView({behavior:"smooth"});});
 search.addEventListener("input",()=>{query=search.value.trim().toLowerCase();renderServices();});document.querySelectorAll("[data-search]").forEach(b=>b.addEventListener("click",()=>{search.value=b.dataset.search;query=search.value.toLowerCase();renderServices();document.getElementById("services").scrollIntoView({behavior:"smooth"});}));document.getElementById("ministrySearch").addEventListener("input",renderMinistries);
 document.getElementById("clearFilters").addEventListener("click",()=>{activeCategory="All";query="";search.value="";renderFilters();renderServices();});
 document.getElementById("dialogClose").addEventListener("click",()=>dialog.close());dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close();});

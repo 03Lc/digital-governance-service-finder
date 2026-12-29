@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5efe5"><meta name="description" content="A fun student side project exploring how to make Nepal public services easier to discover. Independent, experimental and not an official government website.">
+<meta name="theme-color" content="#f8eadb"><meta name="description" content="A fun student side project exploring how to make Nepal public services easier to discover. Independent, experimental and not an official government website.">
 <meta property="og:title" content="GovFind Nepal — a student side project"><meta property="og:description" content="A student-built experiment for discovering Nepal public services. Not an official government website.">
-<title>GovFind Nepal — Digital Government Services</title>
+<title>GovFind Nepal — Government Services at Your Fingertips</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=1.9.8-himalayan"><link rel="icon" href="assets/govfind-logo.svg?v=1.9.8" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=1.9.8-reference-match-reference-match"><link rel="icon" href="assets/govfind-logo.svg?v=1.9.8-reference-match" type="image/svg+xml">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a><div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
@@ -24,18 +24,35 @@
   </details>
  </div>
 </section>
-<header class="topbar"><a class="brand" href="#"><span class="brand-mark"><svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="15" fill="#102846"/><path d="M8 42 23 22l9 11 8-14 17 23v8H8Z" fill="#8fc4f4"/><path d="m8 44 15-13 9 9 8-9 17 14v5H8Z" fill="#426f9e"/><path d="M19 13V5h2v8" stroke="#fff" stroke-width="1.8"/><path d="m21 6 13 4-13 5Z" fill="#e52d43" stroke="#fff" stroke-width=".8"/><circle cx="29" cy="30" r="22" fill="none" stroke="#f3f7ff" stroke-width="4.5"/><path d="m45 46 13 13" stroke="#e52d43" stroke-width="7" stroke-linecap="round"/><path d="m45 46 13 13" stroke="#f3f7ff" stroke-width="2" stroke-linecap="round"/></svg></span><span>GovFind<span class="brand-light"> Nepal</span></span></a>
-<nav><a href="#services" data-en="Services" data-ne="सेवाहरू">Services</a><a href="#locations" data-en="Nearby offices" data-ne="नजिकका कार्यालय">Nearby offices</a><a href="#government" data-en="Government" data-ne="सरकार">Government</a><a href="#how" data-en="How it works" data-ne="कसरी काम गर्छ">How it works</a><a href="#about" data-en="About" data-ne="परिचय">About</a></nav>
-<button class="language" id="languageButton" type="button" aria-label="Switch language">नेपाली</button></header>
+<header class="topbar">
+ <a class="brand" href="#main-content" aria-label="GovFind Nepal home">
+  <img class="brand-crest" src="https://commons.wikimedia.org/wiki/Special:FilePath/Emblem_of_Nepal.svg" alt="">
+  <span>GovFind <span class="brand-light">Nepal</span></span>
+ </a>
+ <nav aria-label="Main navigation">
+  <a class="home-link" href="#main-content" aria-label="Home" title="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z" fill="currentColor"/><path d="M2 10 12 2l10 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></a>
+  <a href="#services" data-en="Services" data-ne="सेवाहरू">Services</a>
+  <a href="#locations" data-en="Office Finder" data-ne="कार्यालय खोजी">Office Finder</a>
+  <a href="#government" data-en="Government Directory" data-ne="सरकारी निर्देशिका">Government Directory</a>
+  <a href="#about" data-en="About" data-ne="परिचय">About</a>
+ </nav>
+ <button class="language" id="languageButton" type="button" aria-label="Switch language"><strong>EN</strong><span aria-hidden="true">|</span><span>नेपाली</span></button>
+</header>
 <main id="main-content">
-<section class="hero"><div class="hero-scenery" aria-hidden="true"><span class="hero-sun"></span><span class="hero-cloud hero-cloud-one"></span><span class="hero-cloud hero-cloud-two"></span><span class="hero-mountains hero-mountains-back"></span><span class="hero-mountains hero-mountains-front"></span><span class="hero-flag"><i></i><b></b></span></div><div class="eyebrow"><span class="live-dot"></span><span data-en="YOUR GUIDE TO NEPAL'S PUBLIC SERVICES" data-ne="नेपालका सार्वजनिक सेवाहरूको जानकारी">YOUR GUIDE TO NEPAL'S PUBLIC SERVICES</span></div>
-<h1 data-en="Government services,<br><span>easier to find.</span>" data-ne="सरकारी सेवाहरू,<br><span>अब सजिलै खोज्नुहोस्।</span>">Government services,<br><span>easier to find.</span></h1>
-<p class="hero-copy" data-en="Tell us what you need. Find the right service, prepare the right documents, and continue through the official government channel." data-ne="तपाईंलाई चाहिएको सेवा खोज्नुहोस्, आवश्यक कागजातबारे बुझ्नुहोस् र आधिकारिक सरकारी माध्यमबाट अगाडि बढ्नुहोस्।">Tell us what you need. Find the right service, prepare the right documents, and continue through the official government channel.</p>
-<div class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Try “renew passport” or “check NID”..." autocomplete="off" aria-label="Search government services"><kbd>⌘ K</kbd></div>
-<div class="quick-search"><span data-en="Quick searches" data-ne="छिटो खोज्नुहोस्">Quick searches</span><button data-search="passport">Passport</button><button data-search="national id">National ID</button><button data-search="driving licence">Driving licence</button><button data-search="pan">PAN / Tax</button></div>
-<div class="hero-foot"><span><b id="serviceCount">0</b> <span data-en="service guides" data-ne="सेवा मार्गदर्शिका">service guides</span></span><i></i><span data-en="English & Nepali" data-ne="अङ्ग्रेजी र नेपाली">English & Nepali</span><i></i><span data-en="Official destination links" data-ne="आधिकारिक लिङ्कहरू">Official destination links</span></div></section>
-<section class="popular-section" aria-labelledby="popularTitle"><div class="section-heading"><div><div class="eyebrow muted" data-en="START WITH A COMMON TASK" data-ne="सामान्य सेवाबाट सुरु गर्नुहोस्">START WITH A COMMON TASK</div><h2 id="popularTitle" data-en="What are you here to do?" data-ne="तपाईं के गर्न चाहनुहुन्छ?">What are you here to do?</h2><p data-en="Shortcuts to common citizen tasks. Select one to see the guide." data-ne="नागरिकले खोज्ने सामान्य सेवाका छिटो लिङ्कहरू। जानकारीका लागि छान्नुहोस्।">Shortcuts to common citizen tasks. Select one to see the guide.</p></div></div>
-<div class="task-grid" id="taskGrid"></div><p class="research-note" data-en="Service shortcuts are based on public-service usage research and common government service journeys; this is not a live popularity ranking." data-ne="यी सेवा लिङ्कहरू सार्वजनिक सेवा प्रयोगसम्बन्धी अध्ययन र सामान्य सरकारी सेवा प्रक्रियामा आधारित छन्; यो प्रत्यक्ष लोकप्रियता क्रम होइन।">Service shortcuts are based on public-service usage research and common government service journeys; this is not a live popularity ranking.</p></section>
+<section class="hero" aria-label="GovFind Nepal public service finder">
+ <div class="hero-content">
+  <div class="hero-eyebrow" data-en="Explore • Prepare • Access" data-ne="खोज्नुहोस् • तयारी गर्नुहोस् • पहुँच पाउनुहोस्">Explore • Prepare • Access</div>
+  <h1 data-en="Government Services<br>at Your Fingertips" data-ne="सरकारी सेवाहरू<br>अब तपाईंको हातमै">Government Services<br>at Your Fingertips</h1>
+  <p class="hero-copy" data-en="Find guides, understand requirements,<br>and visit official .gov.np portals." data-ne="सेवा मार्गदर्शन पाउनुहोस्, आवश्यकताहरू बुझ्नुहोस्,<br>र आधिकारिक .gov.np पोर्टलमा जानुहोस्।">Find guides, understand requirements,<br>and visit official .gov.np portals.</p>
+  <form class="search-wrap" id="heroSearchForm" role="search">
+   <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m16 16 5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+   <input id="searchInput" type="search" placeholder="Search services in English or नेपाली..." autocomplete="off" aria-label="Search government services">
+   <button id="heroSearchButton" type="submit" data-en="Search" data-ne="खोज्नुहोस्">Search</button>
+  </form>
+ </div>
+ <div class="hero-tagline" aria-hidden="true">A Digital<br>Nepal for All</div>
+ <div class="task-grid" id="taskGrid" aria-label="Common government services"></div>
+</section>
 <section class="service-section" id="services"><div class="section-heading"><div><div class="eyebrow muted" data-en="SERVICE DIRECTORY" data-ne="सेवा निर्देशिका">SERVICE DIRECTORY</div><h2 data-en="Browse all services" data-ne="सबै सेवाहरू हेर्नुहोस्">Browse all services</h2><p data-en="Search by service name, document, department or keyword." data-ne="सेवा, कागजात, विभाग वा शब्दबाट खोज्नुहोस्।">Search by service name, document, department or keyword.</p></div><div class="results-label" id="resultsLabel">Showing all services</div></div>
 <div class="category-row" id="categoryFilters" aria-label="Filter by category"></div><div class="service-grid" id="serviceGrid"></div>
 <div class="empty-state" id="emptyState" hidden><div class="empty-icon">⌕</div><h3>No services found</h3><p>Try another keyword or category.</p><button class="outline-btn" id="clearFilters">Clear filters</button></div></section>
@@ -49,5 +66,5 @@
 </main>
 <footer><a class="brand footer-brand" href="#"><span class="brand-mark"><svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="15" fill="#102846"/><path d="M8 42 23 22l9 11 8-14 17 23v8H8Z" fill="#8fc4f4"/><path d="m8 44 15-13 9 9 8-9 17 14v5H8Z" fill="#426f9e"/><path d="M19 13V5h2v8" stroke="#fff" stroke-width="1.8"/><path d="m21 6 13 4-13 5Z" fill="#e52d43" stroke="#fff" stroke-width=".8"/><circle cx="29" cy="30" r="22" fill="none" stroke="#f3f7ff" stroke-width="4.5"/><path d="m45 46 13 13" stroke="#e52d43" stroke-width="7" stroke-linecap="round"/><path d="m45 46 13 13" stroke="#f3f7ff" stroke-width="2" stroke-linecap="round"/></svg></span><span>GovFind<span class="brand-light"> Nepal</span></span></a><span class="footer-note">A fun student side project · Built to experiment, learn and test ideas.</span><span class="footer-meta">Version <a href="CHANGELOG.md">1.9.8</a> · <span id="footerYear">2026</span></span><a href="#main-content">Back to top ↑</a></footer>
 <dialog id="serviceDialog" class="service-dialog"><button class="dialog-close" id="dialogClose" aria-label="Close">×</button><div id="dialogContent"></div></dialog>
-<script src="services.js?v=1.9.8"></script><script src="ministries.js?v=1.9.8"></script><script src="app.js?v=1.9.8"></script>
+<script src="services.js?v=1.9.8-reference-match"></script><script src="ministries.js?v=1.9.8-reference-match"></script><script src="app.js?v=1.9.8-reference-match"></script>
 </body></html>

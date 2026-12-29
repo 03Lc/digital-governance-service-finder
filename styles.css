@@ -284,3 +284,123 @@ footer{border-color:rgba(91,61,39,.14);color:#766f66}.footer-brand{color:#28323a
 :focus-visible{outline-color:#b94437}
 @media(max-width:760px){.hero{margin:12px 0 0;padding:68px 24px 42px}.hero h1{font-size:clamp(40px,8.8vw,56px)}.hero-scenery{background:linear-gradient(180deg,rgba(255,247,234,.94),rgba(255,242,220,.78) 50%,rgba(151,125,94,.24)),linear-gradient(180deg,#f2dfc3,#b8a087)}.hero-foot{justify-content:flex-start}}
 @media(max-width:480px){.hero{padding:58px 17px 34px}.hero h1{font-size:41px;letter-spacing:-2px}.hero-copy{font-size:13px}.search-wrap{margin-top:22px}.popular-section{padding-top:42px}}
+
+
+/* v1.9.8 — exact Nepal-inspired landing reference */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&display=swap');
+.trust-banner{display:none!important}
+.ambient{display:none!important}
+html,body{background:#f7eee3;color:#17213a}
+.topbar{
+ position:absolute!important;top:8px;left:50%;transform:translateX(-50%);
+ width:min(1160px,calc(100% - 80px));max-width:none;height:76px;margin:0;
+ padding:0 18px;border:0;z-index:20;display:flex;align-items:center;
+}
+.brand{display:flex;align-items:center;gap:12px;color:#101a35;font:800 22px Manrope,sans-serif;letter-spacing:-.8px;white-space:nowrap}
+.brand-crest{width:52px;height:52px;object-fit:contain;border-radius:50%;filter:drop-shadow(0 2px 3px rgba(30,30,30,.16))}
+.brand-light{color:#cf2048;font-weight:800}
+.topbar nav{display:flex;align-items:center;gap:clamp(16px,2.8vw,34px);color:#18213a;font-size:13px;font-weight:750}
+.topbar nav a{white-space:nowrap;transition:color .18s ease}
+.topbar nav a:hover{color:#d31948}
+.home-link{width:22px;height:22px;display:grid;place-items:center}
+.home-link svg{width:17px;height:17px}
+.language{display:flex;align-items:center;gap:8px;background:rgba(255,250,245,.78);border:1px solid rgba(255,255,255,.78);border-radius:999px;padding:9px 15px;color:#13203a;font-size:13px;font-weight:700;box-shadow:0 4px 14px rgba(48,35,26,.08);backdrop-filter:blur(12px);white-space:nowrap}
+.language span[aria-hidden="true"]{opacity:.45}
+main{max-width:none;margin:0;padding:0}
+main>section:not(.hero){max-width:1240px;margin-left:auto;margin-right:auto;padding-left:26px;padding-right:26px}
+.hero{
+ position:relative;isolation:isolate;overflow:hidden;width:100%;max-width:none;
+ height:min(100svh,690px);min-height:610px;margin:0;border-radius:0;
+ padding:0 6.2vw 0;text-align:left;box-shadow:none;
+ background-image:linear-gradient(90deg,rgba(255,244,229,.76) 0%,rgba(255,240,220,.48) 37%,rgba(255,240,220,.06) 67%),linear-gradient(0deg,rgba(27,35,22,.28),transparent 34%),url("assets/govfind-nepal-hero.webp?v=1.9.8-reference-match");
+ background-size:cover;background-position:center 41%;background-repeat:no-repeat;
+}
+.hero-scenery{display:none!important}
+.hero-content{position:relative;z-index:3;max-width:590px;padding-top:103px}
+.hero-eyebrow{display:inline-block;margin:0 0 12px;color:#101a32;font:700 31px/1.05 Caveat,cursive;letter-spacing:.1px;transform:rotate(-1.6deg);text-decoration:underline;text-decoration-color:#c8254c;text-decoration-thickness:2px;text-underline-offset:7px}
+.hero h1{max-width:590px;margin:18px 0 12px;color:#0e1832;font:800 clamp(38px,4.45vw,54px)/.99 Manrope,sans-serif;letter-spacing:-2.1px}
+.hero h1 span{color:#0e1832;background:none}
+.hero-copy{max-width:485px;margin:0;color:#17213a;font:650 clamp(15px,1.55vw,18px)/1.38 "DM Sans",sans-serif;letter-spacing:-.2px}
+.search-wrap{
+ width:min(560px,100%);max-width:560px;height:53px;margin:18px 0 0;
+ padding:0 5px 0 17px;display:flex;align-items:center;gap:12px;
+ background:#fffaf6;border:2px solid rgba(255,255,255,.95);border-radius:999px;
+ box-shadow:0 9px 25px rgba(58,41,30,.18);overflow:hidden;
+}
+.search-wrap:focus-within{border-color:#fff;box-shadow:0 0 0 4px rgba(204,30,69,.13),0 9px 25px rgba(58,41,30,.18)}
+.search-icon{width:20px;height:20px;flex:0 0 20px;margin:0;color:#17213a}
+.search-wrap input{min-width:0;flex:1;height:100%;border:0;outline:0;background:transparent;color:#15203a;font:600 14px "DM Sans",sans-serif}
+.search-wrap input::placeholder{color:#4d5360;opacity:1}
+.search-wrap kbd{display:none}
+#heroSearchButton{height:43px;min-width:105px;border:0;border-radius:999px;padding:0 22px;background:#d41446;color:#fff;font:800 14px "DM Sans",sans-serif;cursor:pointer;box-shadow:0 3px 8px rgba(145,16,50,.2);transition:background .18s,transform .18s}
+#heroSearchButton:hover{background:#b90e3a;transform:translateY(-1px)}
+.hero-tagline{position:absolute;z-index:3;right:4.2%;bottom:42px;color:#fff;text-align:center;font:700 38px/.83 Caveat,cursive;letter-spacing:-.4px;text-shadow:0 2px 7px rgba(0,0,0,.68);transform:rotate(-5deg)}
+.hero-tagline:after{content:"";display:block;width:112px;height:3px;margin:12px auto 0;border-radius:50%;background:#e7a62c;transform:rotate(-5deg)}
+.task-grid{
+ position:absolute;z-index:4;left:6%;bottom:26px;width:min(73%,810px);
+ display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;
+}
+.task-card{
+ position:relative;min-width:0;height:122px;padding:10px 5px 9px;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+ border:1px solid #a97748;border-radius:12px;
+ background:linear-gradient(145deg,#fff1d8 0%,#f6d9b1 54%,#e9bd87 100%);
+ color:#142039;text-align:center;font:800 12px/1.15 "DM Sans",sans-serif;
+ box-shadow:inset 0 0 0 4px rgba(255,249,231,.52),inset 0 -3px 0 rgba(117,72,36,.1),0 8px 18px rgba(28,24,14,.26);
+ cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;
+}
+.task-card:before{content:"";position:absolute;inset:5px;border:1px solid rgba(160,108,63,.28);border-radius:8px;pointer-events:none}
+.task-card:hover{transform:translateY(-5px);filter:brightness(1.04);box-shadow:inset 0 0 0 4px rgba(255,249,231,.62),0 13px 22px rgba(28,24,14,.3)}
+.task-icon{width:auto;height:auto;background:none;border:0;border-radius:0;color:inherit;font-size:42px;line-height:1;filter:drop-shadow(0 2px 1px rgba(82,54,30,.17));flex-shrink:0}
+.task-label{display:block;max-width:100%;font-size:12px;line-height:1.1;white-space:normal}
+.task-arrow{display:none}
+.popular-section{display:none!important}
+@media(max-width:1000px){
+ .topbar{width:calc(100% - 34px);padding:0 4px}
+ .brand{font-size:19px}.brand-crest{width:44px;height:44px}
+ .topbar nav{gap:14px;font-size:11px}
+ .language{font-size:12px;padding:8px 10px}
+ .task-grid{width:78%}
+ .task-card{height:112px}
+ .task-icon{font-size:37px}
+ .task-label{font-size:11px}
+ .hero-tagline{font-size:32px;right:2.7%}
+}
+@media(max-width:760px){
+ .topbar{top:5px;width:calc(100% - 28px);height:66px;padding:0 2px}
+ .topbar nav{display:none}
+ .brand{font-size:19px}.brand-crest{width:43px;height:43px}
+ .hero{height:auto;min-height:850px;padding:0 22px 300px;background-position:64% 42%}
+ .hero:before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(255,244,229,.84),rgba(255,240,220,.45) 66%,rgba(255,240,220,.06))}
+ .hero-content{padding-top:112px;max-width:550px}
+ .hero-eyebrow{font-size:28px}
+ .hero h1{font-size:clamp(38px,8vw,50px);letter-spacing:-1.7px}
+ .hero-copy{font-size:15px}
+ .search-wrap{height:52px}
+ .task-grid{left:22px;right:22px;bottom:82px;width:auto;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .task-card{height:108px}
+ .hero-tagline{right:22px;bottom:20px;font-size:26px}
+ .hero-tagline:after{width:78px;margin-top:8px}
+ main>section:not(.hero){padding-left:18px;padding-right:18px}
+}
+@media(max-width:480px){
+ .topbar{width:calc(100% - 24px)}
+ .brand{font-size:18px;gap:8px}
+ .brand-crest{width:39px;height:39px}
+ .language{gap:6px;padding:8px 10px;font-size:11px}
+ .hero{min-height:940px;padding:0 18px 355px;background-position:66% 40%}
+ .hero-content{padding-top:106px}
+ .hero-eyebrow{font-size:26px}
+ .hero h1{font-size:39px}
+ .hero-copy{font-size:14px;line-height:1.42}
+ .hero-copy br{display:none}
+ .search-wrap{gap:8px;padding-left:12px;height:50px}
+ .search-wrap input{font-size:12px}
+ #heroSearchButton{min-width:84px;padding:0 14px;font-size:12px;height:40px}
+ .task-grid{left:18px;right:18px;bottom:72px;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .task-card{height:92px;flex-direction:row;justify-content:flex-start;padding:10px 13px;text-align:left}
+ .task-icon{font-size:33px}
+ .task-label{font-size:12px}
+ .hero-tagline{font-size:24px;right:18px;bottom:18px}
+}
+@media(prefers-reduced-motion:reduce){.task-card,#heroSearchButton{transition:none!important}}
