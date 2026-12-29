@@ -206,3 +206,81 @@ button{ -webkit-tap-highlight-color:transparent}
  .quick-search{gap:7px}
  .hero .quick-search button{padding:7px 11px}
 }
+
+
+/* GovFind Nepal — Himalayan warm editorial redesign (v1.9.8) */
+:root{--bg:#f5efe5;--panel:#fffaf2;--panel2:#efe4d3;--line:rgba(91,61,39,.16);--text:#202a35;--muted:#68727a;--accent:#c74336;--mint:#4d8a76}
+html{background:#f5efe5}
+body{background:radial-gradient(ellipse at 75% 0%,#fff9ee 0,transparent 38%),#f5efe5;color:#202a35}
+.ambient{opacity:.09;filter:blur(110px)}.ambient-one{background:#d98d55}.ambient-two{background:#8b9c78}
+.topbar{max-width:1240px;border-bottom:1px solid rgba(90,61,39,.13);color:#26313b}
+.brand{color:#26313b}.brand-light{color:#c74336}
+.brand-mark{background:#f0dfc8;color:#8b382f;box-shadow:0 3px 12px #76502a18}
+.topbar nav{color:#56616a}.topbar nav a:hover,footer a:hover{color:#bd3e32}
+.language{background:#fffaf3;border:1px solid #dfd0bd;color:#34404a;border-radius:999px;box-shadow:0 3px 12px #76502a0b}
+.language:hover{background:#f1e4d3;border-color:#c9a98a}
+main{max-width:1240px}
+.hero{position:relative;isolation:isolate;overflow:hidden;margin:18px 0 0;padding:92px 42px 52px;min-height:610px;border-radius:25px;text-align:left;background:#e8d5b9;box-shadow:0 20px 55px rgba(91,61,39,.13)}
+.hero-scenery{z-index:-2;inset:0;border-radius:inherit;background:linear-gradient(110deg,rgba(255,247,234,.98) 0%,rgba(255,242,220,.88) 42%,rgba(255,242,220,.08) 76%),linear-gradient(180deg,#f2dfc3 0%,#d5b99a 58%,#8c755e 100%)}
+.hero-scenery:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 76% 24%,rgba(255,214,155,.75),transparent 24%),linear-gradient(180deg,transparent 45%,rgba(54,57,51,.1) 100%)}
+.hero-scenery:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,248,237,.65),transparent 78%),linear-gradient(0deg,rgba(31,38,39,.12),transparent 35%)}
+.hero-sun{position:absolute;display:block;width:125px;height:125px;border-radius:50%;right:24%;top:12%;background:rgba(255,230,185,.7);filter:blur(2px)}
+.hero-cloud{background:rgba(255,255,255,.35);filter:blur(18px)}
+.hero-mountains-back{opacity:.58;background:linear-gradient(145deg,transparent 0 25%,#a7a99b 25.2% 42%,transparent 42.2%),linear-gradient(35deg,transparent 0 39%,#c0b7a3 39.2% 54%,transparent 54.2%);bottom:20%;height:48%}
+.hero-mountains-front{opacity:.7;background:linear-gradient(145deg,transparent 0 30%,#6d786f 30.2% 48%,transparent 48.2%),linear-gradient(35deg,transparent 0 40%,#8a8b7a 40.2% 57%,transparent 57.2%);bottom:8%;height:42%}
+.hero-flag{right:8%;top:15%;filter:drop-shadow(0 6px 9px #49351e33)}
+.hero .eyebrow{justify-content:flex-start;color:#795d44;letter-spacing:1.7px}
+.live-dot{background:#4d8a76;box-shadow:0 0 10px #4d8a7655}
+.hero h1{position:relative;max-width:650px;margin:22px 0 14px;color:#1d2935;font-size:clamp(44px,5.3vw,66px);line-height:1.06;letter-spacing:-3.1px}
+.hero h1 span{background:linear-gradient(90deg,#b43d32,#d47745);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-copy{max-width:490px;margin:0;color:#46515a;font-size:15px;line-height:1.7}
+.search-wrap{max-width:590px;height:58px;margin:28px 0 12px;background:#fffdf9;border:1px solid #d7c4ad;border-radius:13px;box-shadow:0 12px 32px rgba(88,58,33,.12)}
+.search-wrap:focus-within{border-color:#b94b3d;box-shadow:0 0 0 4px rgba(190,70,55,.1),0 12px 32px rgba(88,58,33,.12)}
+.search-icon{color:#9d5945}.search-wrap input{color:#26313b}.search-wrap input::placeholder{color:#8a8c89}.search-wrap kbd{color:#716b62;border-color:#d8cbbb;background:#f8f2e9}
+.quick-search{justify-content:flex-start;flex-wrap:wrap;color:#665b50}
+.quick-search>span{color:#675b4e;font-weight:700}
+.hero .quick-search button{background:rgba(255,250,242,.8);border:1px solid #d4bfa6;color:#4c4c47;border-radius:8px;padding:8px 12px;font-weight:700}
+.hero .quick-search button:hover{background:#fff;border-color:#b94b3d;color:#a63830;transform:translateY(-2px)}
+.hero-foot{justify-content:flex-start;gap:16px;margin-top:35px;color:#625f58}
+.hero-foot b{color:#26313b}.hero-foot i{background:#ad9b86}
+.popular-section{padding:54px 0 62px}
+.eyebrow.muted{color:#a0523e}
+.section-heading h2,.how-section h2{color:#202a35}
+.section-heading p{color:#68727a}
+.task-card{background:linear-gradient(145deg,#fffaf2,#f0e4d3);border-color:#e0d0bc;color:#28323a;box-shadow:0 5px 18px rgba(88,58,33,.055)}
+.task-card:hover{border-color:#c47a58;box-shadow:0 10px 24px rgba(88,58,33,.1)}
+.task-icon{background:#ead8c1;color:#8f4738}
+.task-arrow{color:#b64a3d}
+.research-note{color:#81776b}
+.service-section,.location-section,.government-section,.how-section{border-color:rgba(91,61,39,.14)}
+.category-btn{background:#fffaf2;border-color:#dfd0bd;color:#645e56}
+.category-btn.active,.category-btn:hover{background:#b94437;color:#fff;border-color:#b94437}
+.service-card{background:#fffaf3;border-color:#e3d5c4;color:#26313b;box-shadow:0 6px 22px rgba(78,57,37,.06)}
+.service-card:hover{background:#fff;border-color:#c88a68;box-shadow:0 13px 30px rgba(78,57,37,.12)}
+.card-image{background:#e5d4bf}.card-image:after{background:linear-gradient(transparent,rgba(48,39,30,.25))}
+.service-icon{background:#f0e2d1;color:#9b4939}.service-card h3{color:#26313b}.service-card p,.service-card .service-summary{color:#6e777b}.card-meta{color:#a14d3d}.tag{color:#9b4a3b;background:#f4e3d7}
+.results-label{color:#7c746a}
+.location-picker label{color:#625e57}.location-picker select,.ministry-tools input{background:#fffaf3;border-color:#dfd0bd;color:#29343c}
+.location-placeholder{border-color:#d7c5af;color:#777168}
+.office-card,.ministry-card{background:#fffaf3;border-color:#e2d3c1;box-shadow:0 5px 18px rgba(78,57,37,.05)}
+.office-type,.ministry-label{color:#a24e3c}.office-icon,.ministry-symbol{background:#f0e1d0;color:#98503d}.office-card h3,.ministry-card h3{color:#26313b}.office-card>p,.ministry-card p{color:#6e777b}.office-contact{background:#f4e8d9;color:#514d47}.office-link,.ministry-card a,.source-inline{color:#a54437}
+.government-hub{background:radial-gradient(circle at 35% 25%,#f6e8d5,#dfc6a7 68%,#c6a787);border-color:#c69b73;box-shadow:0 0 0 9px rgba(173,119,72,.07),0 0 40px rgba(130,91,53,.12)}
+.government-hub strong{color:#29343c}.government-hub small{color:#6d6255}
+.government-connectors .orbit{stroke:rgba(139,101,67,.2)}.government-connectors .connector{stroke:rgba(139,101,67,.28)}
+.ministry-node{background:linear-gradient(145deg,#fffaf3,#f0e4d5);border-color:#dfcdb8;color:#28323a;box-shadow:0 7px 20px rgba(78,57,37,.08)}
+.ministry-node:hover,.ministry-node.selected{background:#fff;border-color:#b66a4e;box-shadow:0 0 0 3px rgba(182,106,78,.1),0 12px 26px rgba(78,57,37,.12)}
+.node-number{background:#ead8c1;color:#8d4b3b}.node-name{color:#3d4140}.node-hint{color:#8d6d58}
+.ministry-detail{background:#fffaf3;border-color:#e2d3c1}
+.detail-placeholder>span,.selected-symbol{background:#f0e1d0;color:#a24e3c}
+.detail-placeholder strong,.selected-copy h3{color:#26313b}.detail-placeholder p,.selected-copy p{color:#6e777b}
+.selected-copy a{color:#a54437}
+.steps article{background:#fffaf3;border-color:#e2d3c1;box-shadow:0 5px 18px rgba(78,57,37,.045)}
+.steps article>span{color:#b18c6e}.step-icon{color:#b24c3d}.steps h3{color:#26313b}.steps p{color:#6e777b}
+.notice{background:#efe2d1;border-color:#dfcbb4}.notice-icon{color:#a34b3c}.notice h3{color:#28323a}.notice p{color:#646b6c}
+.reference-strip{background:#fffaf3;border-color:#e2d3c1}.reference-strip>span{color:#9e624b}.reference-strip a{color:#a54437}.reference-strip small{color:#81776b}
+footer{border-color:rgba(91,61,39,.14);color:#766f66}.footer-brand{color:#28323a}.footer-brand .brand-mark{background:#f0dfc8}
+.service-dialog{background:#fffaf3;color:#26313b;border-color:#e0cfbb;box-shadow:0 25px 90px #39271933}.service-dialog::backdrop{background:#211a14a8}.dialog-close{background:#efe1d1;color:#55463a}.dialog-category{color:#a24e3c}.dialog-desc,.detail-block p,.detail-block li{color:#68727a}.detail-block{border-color:#e5d7c7}.official-link{background:#b94437;color:white}.source-note{color:#81776b}
+.empty-state,.empty-state h3{color:#68727a}.outline-btn{color:#8f4438;border-color:#d7c5af}
+:focus-visible{outline-color:#b94437}
+@media(max-width:760px){.hero{margin:12px 0 0;padding:68px 24px 42px}.hero h1{font-size:clamp(40px,8.8vw,56px)}.hero-scenery{background:linear-gradient(180deg,rgba(255,247,234,.94),rgba(255,242,220,.78) 50%,rgba(151,125,94,.24)),linear-gradient(180deg,#f2dfc3,#b8a087)}.hero-foot{justify-content:flex-start}}
+@media(max-width:480px){.hero{padding:58px 17px 34px}.hero h1{font-size:41px;letter-spacing:-2px}.hero-copy{font-size:13px}.search-wrap{margin-top:22px}.popular-section{padding-top:42px}}
