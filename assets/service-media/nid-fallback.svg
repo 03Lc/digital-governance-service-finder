@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-labelledby="title desc">
+<title id="title">National Identity Card service illustration</title><desc id="desc">A blank illustrative card with a Himalayan motif and no personal information.</desc>
+<rect width="600" height="340" rx="24" fill="#e9f3ef"/><g transform="translate(60 70)">
+<rect width="480" height="205" rx="18" fill="#fff" stroke="#277c68" stroke-width="3"/><rect x="10" y="10" width="460" height="185" rx="13" fill="#f1faf5" stroke="#b3d4c6"/>
+<text x="240" y="39" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#194e43">GOVERNMENT OF NEPAL</text><text x="240" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" letter-spacing="2" fill="#397766">NATIONAL IDENTITY CARD · SAMPLE</text>
+<rect x="28" y="80" width="68" height="83" rx="7" fill="#d7e8df" stroke="#8fb8a6"/><path d="m110 150 64-60 41 35 44-44 75 70z" fill="#7fb39b"/><path d="m110 150 64-28 41 15 44-23 75 36z" fill="#397c69"/><g stroke="#a6c7b8" stroke-width="3"><path d="M360 93h84M360 115h84M360 137h84M110 177h160"/></g></g>
+<text x="300" y="319" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#496b60">Anonymised visual guide · no personal data</text></svg>

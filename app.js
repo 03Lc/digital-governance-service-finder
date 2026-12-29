@@ -45,7 +45,13 @@ function renderServices(){
  list.forEach(s=>{
   const card=document.createElement("button");card.type="button";card.className="service-card";card.dataset.service=s.id;card.setAttribute("aria-label",field(s.name)+" — "+t("Open service guide","सेवा मार्गदर्शिका खोल्नुहोस्"));
   const hook=hooks[s.id]||["A clearer way to get started","सुरु गर्न अझ सहज तरिका"];
-  card.innerHTML='<div class="service-card-arch"><span class="service-icon" aria-hidden="true">'+s.icon+'</span></div><div class="card-body"><span class="service-kicker">'+t("YOUR SERVICE GUIDE","सेवा मार्गदर्शिका")+'</span><h3>'+escapeHtml(field(s.name))+'</h3><p class="service-summary">'+escapeHtml(field(s.summary))+'</p><div class="card-meta">'+t("EXPLORE THE GUIDE","विवरण हेर्नुहोस्")+' <span aria-hidden="true">→</span></div></div>'
+  const media=typeof SERVICE_MEDIA!=="undefined"?SERVICE_MEDIA[s.id]:null;
+  const art=media
+   ?'<div class="service-card-arch service-card-photo-arch"><img class="service-card-art-fallback" src="'+escapeHtml(media.fallback)+'" alt="" aria-hidden="true"><img class="service-card-photo" src="'+escapeHtml(media.src)+'" alt="'+escapeHtml(field(media.alt))+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>'
+   :'<div class="service-card-arch"><span class="service-icon" aria-hidden="true">'+s.icon+'</span></div>';
+  card.innerHTML=art+'<div class="card-body"><span class="service-kicker">'+t("YOUR SERVICE GUIDE","सेवा मार्गदर्शिका")+'</span><h3>'+escapeHtml(field(s.name))+'</h3><p class="service-summary">'+escapeHtml(field(s.summary))+'</p><div class="card-meta">'+t("EXPLORE THE GUIDE","विवरण हेर्नुहोस्")+' <span aria-hidden="true">→</span></div></div>';
+  const photo=card.querySelector(".service-card-photo");
+  if(photo)photo.addEventListener("error",()=>card.classList.add("media-fallback"));
   card.addEventListener("click",()=>openService(s.id));grid.appendChild(card);
  });
  document.getElementById("serviceCount").textContent=SERVICES.length;document.getElementById("emptyState").hidden=list.length!==0;
@@ -63,7 +69,7 @@ function renderMinistries(){
  const list=MINISTRIES.filter(m=>(m.en+" "+m.ne+" "+m.scope+" "+m.scopeNe).toLowerCase().includes(q)),total=MINISTRIES.length;
  const outer=list.filter((_,i)=>i%3===0),inner=list.filter((_,i)=>i%3!==0),positions=[];
  list.forEach((m,i)=>{const ring=i%3===0?"outer":"inner",items=ring==="outer"?outer:inner,index=items.indexOf(m),angle=(-90+(360/items.length)*index)*(Math.PI/180),rx=ring==="outer"?43:29,ry=ring==="outer"?40:27;positions.push({m,x:50+Math.cos(angle)*rx,y:50+Math.sin(angle)*ry,ring,color:palette[i%palette.length]});});
- el.innerHTML=positions.map(({m,x,y,color})=>{const names=shortNames[m.id]||[m.en,m.ne];return '<a class="ministry-node" href="'+escapeHtml(m.url)+'" target="_blank" rel="noopener noreferrer" title="'+escapeHtml(m.en)+'" style="--x:'+x+'%;--y:'+y+'%;--node-accent:'+color+'" aria-label="'+escapeHtml(lang==="ne"?m.ne:m.en)+' — '+t("Open official ministry website","आधिकारिक मन्त्रालय वेबसाइट खोल्नुहोस्")+'"><span class="node-icon" aria-hidden="true">'+(icons[m.id]||"🏛️")+'</span><span class="node-name">'+escapeHtml(lang==="ne"?names[1]:names[0])+'</span><span class="node-hint">'+t("Open ministry website","मन्त्रालय वेबसाइट खोल्नुहोस्")+' ↗</span></a>';}).join("");
+ el.innerHTML=positions.map(({m,x,y,color})=>{const names=shortNames[m.id]||[m.en,m.ne];return '<a class="ministry-node" href="'+escapeHtml(m.url)+'" target="_blank" rel="noopener noreferrer" title="'+escapeHtml(m.en)+'" style="--x:'+x+'%;--y:'+y+'%;--node-accent:'+color+'" aria-label="'+escapeHtml(lang==="ne"?m.ne:m.en)+' — '+t("Open official ministry website","आधिकारिक मन्त्रालय वेबसाइट खोल्नुहोस्")+'"><span class="node-icon" aria-hidden="true">'+(icons[m.id]||"🏛️")+'</span><span class="node-name">'+escapeHtml(lang==="ne"?names[1]:names[0])+'</span><span class="node-scope">'+escapeHtml(lang==="ne"?(m.scopeNe||m.scope):(m.scope||m.scopeNe||""))+'</span><span class="node-hint">'+t("Official website","आधिकारिक वेबसाइट")+' ↗</span></a>';}).join("");
  svg.innerHTML='<circle class="orbit orbit-outer" cx="50%" cy="50%" r="40%"/><circle class="orbit orbit-inner" cx="50%" cy="50%" r="27%"/>'+positions.map(p=>'<line class="connector '+p.ring+'" x1="50%" y1="50%" x2="'+p.x+'%" y2="'+p.y+'%" style="stroke:'+p.color+';opacity:.5"/>').join("");
 
  document.getElementById("ministryCount").textContent=list.length+" / "+total+" "+t("institutions","निकाय");

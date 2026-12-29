@@ -1,6 +1,11 @@
 # Changelog
 
 ## 1.9.8
+- Fixed the hero-photo stacking order so the Himalayan background renders behind hero content.
+- Slimmed the independent-project identity strip and adjusted navigation offset.
+- Redesigned the local office finder and federal directory into compact responsive layouts.
+- Added an assets/service-media image registry and local fallback illustrations for Passport and National ID service images.
+- Removed the design-reference strip.
 - Refined the landing page to the selected Himalayan Civic Editorial direction, with a directly rendered hero photograph and Newari-inspired pagoda skyline divider.
 - Rebuilt all service cards with one consistent arched-top template, aligned content and stronger accessible contrast; category colours vary without changing card geometry.
 - Applied the supplied GovFind Nepal mountain-and-magnifier logo to the header, footer, brand favicon and directory hub.
