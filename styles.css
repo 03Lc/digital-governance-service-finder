@@ -703,3 +703,74 @@ footer>a:last-child{color:#ffcf77}
 @media(prefers-reduced-motion:reduce){
  .service-card,.ministry-node,.office-link,.category-btn{transition:none!important}
 }
+
+
+/* Independent-project identity strip — positioned above the hero and navigation */
+.trust-banner{
+ display:block!important;position:relative;z-index:40;width:100%;height:80px;
+ box-sizing:border-box;margin:0;padding:0 22px;
+ border-top:2px solid #262626;border-bottom:7px solid #fff4cf;
+ background:#efefef;color:#1e2935;
+}
+.trust-banner-inner{
+ width:min(1175px,100%);height:100%;margin:0 auto;
+ display:flex;align-items:center;justify-content:flex-start;gap:16px;
+}
+.trust-flag{
+ display:grid;place-items:center;flex:0 0 32px;width:32px;height:28px;
+ font-family:system-ui,sans-serif;font-size:26px;line-height:1;
+}
+.trust-banner-title{
+ color:#20262c;font:500 clamp(15px,1.75vw,22px)/1.2 "DM Sans",sans-serif;
+ letter-spacing:-.35px;white-space:nowrap;
+}
+.trust-details{position:relative;align-self:center;margin-left:0;flex:0 0 auto}
+.trust-details summary{
+ min-height:54px;display:flex;align-items:center;gap:9px;
+ list-style:none;cursor:pointer;user-select:none;
+ padding:8px 10px;background:#f4f4f4;
+ border:6px solid #07869a;border-radius:0;
+ color:#284e78;font:600 clamp(14px,1.6vw,21px)/1.1 "DM Sans",sans-serif;
+ text-decoration:underline;text-underline-offset:3px;
+ box-shadow:0 0 0 1px rgba(0,0,0,.04);
+}
+.trust-details summary::-webkit-details-marker{display:none}
+.trust-details summary:after{
+ content:"";width:9px;height:9px;flex:0 0 9px;
+ border-right:2px solid #284e78;border-bottom:2px solid #284e78;
+ transform:rotate(45deg) translateY(-2px);transition:transform .18s ease;
+}
+.trust-details[open] summary:after{transform:rotate(225deg) translate(-1px,-1px)}
+.trust-details summary:hover{background:#fff}
+.trust-details summary:focus-visible{outline:3px solid #172f49;outline-offset:3px}
+.trust-panel{
+ position:absolute;top:calc(100% + 10px);left:0;z-index:60;
+ width:min(560px,calc(100vw - 32px));padding:19px 20px;
+ border:1px solid #d7dce0;border-top:5px solid #07869a;border-radius:0 0 10px 10px;
+ background:#fff;box-shadow:0 16px 38px rgba(16,35,48,.19);
+ color:#263640;
+}
+.trust-panel article{display:flex;align-items:flex-start;gap:13px}
+.trust-panel article+article{margin-top:16px;padding-top:15px;border-top:1px solid #e7e9eb}
+.trust-symbol{
+ flex:0 0 29px;width:29px;height:29px;display:grid;place-items:center;
+ border-radius:50%;font-weight:800;background:#e8f4f6;color:#087b8e;
+}
+.trust-panel strong{display:block;color:#172f49;font-size:14px;line-height:1.35}
+.trust-panel p{margin:5px 0 0;color:#4e5c64;font-size:12px;line-height:1.6}
+.topbar{top:80px!important}
+@media(max-width:760px){
+ .trust-banner{height:76px;padding:0 13px}
+ .trust-banner-inner{gap:9px}
+ .trust-flag{flex-basis:26px;width:26px;font-size:22px}
+ .trust-banner-title{font-size:clamp(11px,2.2vw,14px);white-space:normal;line-height:1.16;max-width:45vw}
+ .trust-details summary{min-height:46px;padding:6px 7px;border-width:4px;font-size:clamp(11px,2vw,14px);gap:7px}
+ .trust-details summary:after{width:7px;height:7px;flex-basis:7px}
+ .topbar{top:76px!important}
+}
+@media(max-width:390px){
+ .trust-banner{padding:0 8px}
+ .trust-banner-inner{gap:7px}
+ .trust-banner-title{font-size:11px;max-width:42vw}
+ .trust-details summary{font-size:10px;padding:5px 6px}
+}
