@@ -1,24 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
-<title id="title">GovFind Nepal logo</title>
-<defs>
- <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fbff"/><stop offset=".55" stop-color="#9ec8ff"/><stop offset="1" stop-color="#5f9be8"/></linearGradient>
- <linearGradient id="mount" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d9efff"/><stop offset="1" stop-color="#3d76bd"/></linearGradient>
- <clipPath id="lens"><circle cx="54" cy="53" r="39"/></clipPath>
-</defs>
-<circle cx="54" cy="53" r="46" fill="#0b1b35" stroke="url(#glass)" stroke-width="7"/>
-<g clip-path="url(#lens)">
- <rect x="12" y="12" width="84" height="82" fill="#103d79"/>
- <path d="M7 65 31 37l15 17 15-22 39 40v27H7Z" fill="url(#mount)"/>
- <path d="m9 73 23-18 14 14 15-13 35 22v19H9Z" fill="#173f72"/>
- <path d="M51 33V19h3v14" stroke="#eaf4ff" stroke-width="2"/>
- <path d="M55 20 74 27 55 35Z" fill="#dc2638" stroke="#fff" stroke-width="1"/>
- <path d="M55 35 76 43 55 51Z" fill="#dc2638" stroke="#fff" stroke-width="1"/>
- <path d="m64 28 2 3-2 3-2-3Z M65 39l2 3-2 3-2-3Z" fill="#fff"/>
- <path d="M27 72h53v5H27zM33 63h41v9H33zM39 56h29l-5-6H44z" fill="#f3f8ff"/>
- <path d="M39 77v11h5V77m9 0v11h5V77m9 0v11h5V77" fill="#f3f8ff"/>
- <path d="M24 90h59" stroke="#f3f8ff" stroke-width="4"/>
-</g>
-<path d="M17 80c8 15 26 22 45 20 12-1 22-7 29-15" fill="none" stroke="#e5283e" stroke-width="8" stroke-linecap="round"/>
-<path d="M80 99 107 119" stroke="url(#glass)" stroke-width="15" stroke-linecap="round"/>
-<path d="M80 99 107 119" stroke="#dcecff" stroke-width="5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="843" height="840" viewBox="0 0 843 840" role="img" aria-labelledby="title desc">
+<title id="title">GovFind Nepal</title><desc id="desc">A bright blue Himalayan mountain range above a navy magnifying glass enclosed in a circular outline.</desc>
+<path fill="#26abe2" fill-rule="evenodd" d="M 839 441 L 648 258 L 644 258 L 611 286 L 561 225 L 524 251 L 432 114 L 401 151 L 379 120 L 284 231 L 262 218 L 201 292 L 199 258 L 3 442 L 290 442 L 301 412 L 319 387 L 337 370 L 370 351 L 394 344 L 409 342 L 428 342 L 452 346 L 472 353 L 499 369 L 520 389 L 531 404 L 541 423 L 547 442 Z M 188 276 L 179 355 L 175 351 L 163 320 L 93 368 L 89 368 L 182 279 Z M 647 273 L 650 273 L 732 356 L 686 339 L 673 360 L 669 352 Z M 562 244 L 612 303 L 611 305 L 590 293 L 580 304 L 578 303 L 561 248 Z M 266 235 L 266 259 L 259 316 L 250 280 L 220 294 L 213 295 Z M 375 136 L 389 158 L 309 222 L 311 216 Z M 430 132 L 571 342 L 570 344 L 462 221 L 428 319 L 426 317 L 417 276 L 415 224 L 419 180 Z M 5 400 L 6 429 L 39 397 L 44 349 L 55 304 L 66 274 L 88 229 L 110 195 L 135 164 L 184 118 L 216 95 L 242 80 L 276 64 L 306 53 L 368 39 L 401 36 L 443 36 L 507 45 L 567 64 L 622 92 L 676 132 L 723 182 L 740 205 L 761 240 L 781 284 L 792 318 L 802 367 L 804 397 L 838 429 L 837 382 L 833 351 L 825 313 L 813 275 L 801 246 L 774 196 L 753 166 L 733 142 L 699 108 L 675 88 L 635 61 L 597 41 L 566 28 L 520 14 L 477 6 L 443 3 L 400 3 L 366 6 L 332 12 L 288 24 L 248 40 L 215 57 L 179 80 L 143 109 L 110 142 L 85 173 L 66 201 L 42 246 L 30 275 L 18 313 L 8 364 Z"/>
+<path fill="#052b47" fill-rule="evenodd" d="M 6 450 L 10 487 L 18 525 L 31 566 L 47 603 L 65 636 L 88 670 L 113 700 L 141 728 L 167 750 L 203 775 L 262 805 L 323 825 L 366 833 L 401 836 L 443 836 L 477 833 L 524 824 L 566 811 L 595 799 L 640 775 L 693 736 L 744 684 L 765 656 L 790 615 L 809 574 L 822 536 L 831 499 L 837 450 L 804 450 L 799 490 L 790 528 L 776 567 L 762 597 L 735 641 L 714 668 L 678 705 L 654 725 L 599 760 L 542 785 L 498 796 L 467 801 L 401 803 L 345 796 L 313 788 L 271 773 L 242 759 L 210 740 L 165 705 L 135 675 L 113 648 L 91 615 L 75 585 L 53 528 L 44 490 L 39 450 Z M 456 361 L 433 356 L 404 356 L 378 362 L 359 371 L 337 387 L 325 400 L 312 420 L 304 440 L 300 458 L 299 481 L 301 498 L 309 523 L 328 553 L 346 570 L 371 585 L 363 614 L 354 619 L 346 630 L 319 719 L 319 733 L 321 738 L 328 746 L 336 750 L 345 751 L 353 749 L 358 746 L 366 736 L 394 643 L 394 634 L 388 622 L 396 595 L 398 593 L 429 594 L 447 591 L 465 585 L 484 575 L 495 567 L 514 547 L 523 533 L 533 510 L 538 484 L 538 465 L 534 443 L 524 418 L 506 393 L 493 381 L 478 371 Z M 401 380 L 436 380 L 458 387 L 475 397 L 493 414 L 500 424 L 509 442 L 514 461 L 514 488 L 506 515 L 495 533 L 483 546 L 470 556 L 455 564 L 434 570 L 413 571 L 399 569 L 380 563 L 364 554 L 355 547 L 339 529 L 329 510 L 324 494 L 324 456 L 329 439 L 338 422 L 362 397 L 379 387 Z M 415 394 L 398 394 L 386 397 L 370 405 L 359 414 L 350 425 L 342 441 L 338 468 L 339 469 L 348 442 L 366 418 L 389 402 Z"/>
 </svg>

@@ -1,6 +1,9 @@
 # Changelog
 
 ## 1.9.8
+- Applied the supplied GovFind Nepal mountain-and-magnifier logo to the header, footer, brand favicon and directory hub.
+- Unified the full single-page experience around the logo's cyan and navy, with Nepal-inspired terracotta, jade, marigold and carved-wood accents.
+- Reworked service cards into distinct colour families, refreshed office and ministry directories, and styled guides, steps, notices and footer consistently.
 - Reframed the project publicly as a fun, independent student side project built to experiment with ideas and learn by making.
 - Rewrote the README around the project's origin, learning goals, technology, structure, local setup and limitations.
 - Updated website About copy, footer tagline and social metadata to make the student-experiment identity clear.
