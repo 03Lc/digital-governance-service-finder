@@ -1371,3 +1371,18 @@ footer{background:#102d4a!important;border-image:repeating-linear-gradient(90deg
  .service-card{min-height:300px!important}
 }
 @media(max-width:430px){.service-grid{grid-template-columns:1fr!important}}
+
+
+/* Local SVG service art and actual Newari carved-wood divider strip. */
+.carved-divider{
+ background-image:linear-gradient(180deg,rgba(70,30,15,.08),rgba(54,24,13,.16)),url("assets/govfind-newari-wood-trim.webp?v=1.9.8-traditional")!important;
+ background-size:100% 100%!important;background-position:center!important;background-repeat:no-repeat!important;
+}
+.carved-divider:before,.carved-divider:after{content:none!important}
+.task-art{width:104px;height:83px;display:grid;place-items:center;position:relative;margin:1px 0 0}
+.task-art img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 3px 2px rgba(51,38,28,.15))}
+.task-icon-fallback{display:none;font-size:50px;line-height:1}
+.task-card.art-fallback .task-icon-fallback{display:block}
+.task-card.art-fallback .task-art img{display:none}
+.task-card .task-icon{display:none!important}
+@media(max-width:760px){.task-art{height:75px;width:93px}}
