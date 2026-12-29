@@ -1,6 +1,10 @@
 # Changelog
 
 ## 1.9.8
+- Fixed the 1366×768 landing-page overflow: the hero search is now fully contained above the carved divider.
+- Rebalanced the six shortcut cards so their illustrations, descriptions and arrows remain inside the cards at desktop and mobile sizes.
+- Adjusted tablet navigation spacing and mobile heading wrapping.
+- Tested the first-screen layout with headless Chromium at desktop, tablet and mobile viewport sizes.
 - Enlarged the homepage hero, headline, search, navigation and six service shortcuts using viewport-aware sizing so the full first-screen composition fits desktop displays more effectively.
 - Rebuilt the homepage to match the selected Newari-inspired mockup: slim notice, translucent navigation, panoramic Himalayan/pagoda hero, carved divider, six illustrated service arches and paired directory/office feature panels.
 - Extended the same carved-wood and parchment visual system across directory, office finder, government listings and service-guide cards.
