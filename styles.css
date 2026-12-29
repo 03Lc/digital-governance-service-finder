@@ -1386,3 +1386,100 @@ footer{background:#102d4a!important;border-image:repeating-linear-gradient(90deg
 .task-card.art-fallback .task-art img{display:none}
 .task-card .task-icon{display:none!important}
 @media(max-width:760px){.task-art{height:75px;width:93px}}
+
+
+/* ============================================================
+   HOMEPAGE SCREEN FIT — enlarge the first-screen composition.
+   The first view contains the hero, search, wood divider and
+   all six service shortcuts without clipping on desktop.
+   ============================================================ */
+@media (min-width: 761px) {
+ .topbar{
+  height:78px!important;
+  margin-bottom:-78px!important;
+  padding-left:max(5.2vw,34px)!important;
+  padding-right:max(5.2vw,34px)!important;
+ }
+ .brand{font-size:29px!important;gap:13px!important}
+ .brand-crest{width:74px!important;height:74px!important}
+ .topbar nav{gap:clamp(21px,3vw,48px)!important;font-size:16px!important}
+ .language{min-height:46px!important;font-size:15px!important;padding-right:14px!important}
+ .language strong{min-width:47px!important;min-height:37px!important}
+ .trust-banner{height:42px!important;min-height:42px!important}
+ .hero{
+  height:clamp(410px,54svh,620px)!important;
+  min-height:clamp(410px,54svh,620px)!important;
+  padding-left:max(7.5vw,38px)!important;
+  padding-right:max(7.5vw,38px)!important;
+ }
+ .hero-content{
+  max-width:min(760px,58vw)!important;
+  padding-top:clamp(112px,14svh,160px)!important;
+ }
+ .hero-eyebrow{font-size:clamp(40px,3.2vw,49px)!important;margin-bottom:18px!important}
+ .hero h1{
+  max-width:760px!important;
+  font-size:clamp(58px,5vw,76px)!important;
+  line-height:.98!important;
+  letter-spacing:-2.7px!important;
+  margin-top:14px!important;
+  margin-bottom:16px!important;
+ }
+ .hero-copy{font-size:clamp(19px,1.55vw,23px)!important;line-height:1.43!important;max-width:650px!important}
+ .search-wrap{
+  width:min(760px,58vw)!important;
+  max-width:760px!important;
+  height:clamp(60px,7svh,72px)!important;
+  margin-top:22px!important;
+  padding-left:23px!important;
+ }
+ .search-icon{width:25px!important;height:25px!important;flex-basis:25px!important}
+ .search-wrap input{font-size:clamp(16px,1.2vw,19px)!important}
+ #heroSearchButton{
+  min-width:clamp(126px,10vw,150px)!important;
+  height:clamp(49px,5.5svh,58px)!important;
+  font-size:clamp(17px,1.25vw,19px)!important;
+ }
+ .quick-services{padding-bottom:clamp(10px,1.8svh,20px)!important}
+ .carved-divider{
+  height:clamp(54px,6.7svh,69px)!important;
+  margin-bottom:clamp(9px,1.3svh,14px)!important;
+ }
+ .find-nearby-ribbon{
+  min-width:clamp(320px,29vw,410px)!important;
+  height:clamp(48px,5.8svh,59px)!important;
+  padding:0 30px!important;
+  font-size:clamp(17px,1.4vw,20px)!important;
+ }
+ .task-grid{
+  max-width:1600px!important;
+  gap:clamp(13px,1.25vw,20px)!important;
+ }
+ .task-card{
+  height:clamp(220px,29svh,310px)!important;
+  min-height:clamp(220px,29svh,310px)!important;
+  padding:clamp(18px,2.3svh,27px) 15px 17px!important;
+ }
+ .task-art{width:clamp(100px,8.3vw,126px)!important;height:clamp(76px,10.5svh,112px)!important}
+ .task-label{font-size:clamp(16px,1.25vw,19px)!important;min-height:46px!important}
+ .task-description{font-size:clamp(12px,.92vw,14px)!important;line-height:1.45!important;max-width:235px!important}
+ .task-arrow{width:31px!important;height:31px!important;font-size:19px!important}
+ .quick-services{padding-left:3.7vw!important;padding-right:3.7vw!important}
+}
+
+/* Taller desktop viewports use the extra space to scale the whole
+   first fold proportionally instead of leaving a small cluster. */
+@media (min-width: 761px) and (min-height: 900px) {
+ .hero{height:56svh!important;min-height:56svh!important}
+ .hero-content{padding-top:15svh!important}
+ .task-card{height:30svh!important;min-height:30svh!important}
+ .task-art{height:11svh!important}
+}
+
+/* Preserve all six cards on a compact two-row mobile layout;
+   mobile remains naturally scrollable rather than shrinking text. */
+@media (max-width:760px) {
+ .hero h1{font-size:clamp(39px,8.4vw,54px)!important}
+ .hero-eyebrow{font-size:34px!important}
+ .task-card{min-height:218px!important}
+}
